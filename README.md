@@ -1382,7 +1382,7 @@ The model that reasons about the task is trained to produce robot actions or exe
   **Task · Manipulation**
 - [arXiv 2026.11.14](https://arxiv.org/abs/2611.19287), VLN-Flash: Parallel Action Decoding with Adaptive Execution for Vision-and-Language Navigation
   **Task · Locomotion & Navigation**
-- 🌟[arXiv 2026.11.13](https://arxiv.org/abs/2611.18562), Training Reasoning Models in Simulation to Natively Use Real Robots, [website](https://mit-han-lab.github.io/pear-blog/), [code](https://github.com/mit-han-lab/pear), [X · Jiaming Tang’s original release thread](https://x.com/jmtang42/status/2121303649976455502) (1,259 likes · 119,881 views · Nov 27, 2026), [X · Kunjun Li’s SpecPilot acceleration test on PEAR](https://x.com/li_kunjun/status/2122455601116856815) (214 likes · 16,944 views · Nov 28, 2026)
+- 🌟[arXiv 2026.11.13](https://arxiv.org/abs/2611.18562), Training Reasoning Models in Simulation to Natively Use Real Robots, [website](https://mit-han-lab.github.io/pear-blog/), [code](https://github.com/mit-han-lab/pear), [X · Kunjun Li’s SpecPilot acceleration test on PEAR](https://x.com/li_kunjun/status/2122455601116856815) (214 likes · 16,966 views · Nov 29, 2026)
   **Task · Manipulation**
 - [arXiv 2026.11.12](https://arxiv.org/abs/2611.17442), Racing the Clock: Teaching VLNs Budget-Conditioned Object Search, [GitHub](https://github.com/GoldenGait/racing-the-clock)
   **Task · Locomotion & Navigation**
@@ -1569,6 +1569,8 @@ These works evaluate capabilities across architectures or study components such 
   **Evaluation**
 - 🌟[arXiv 2026.11.22](https://arxiv.org/abs/2611.29553), Detecting Is Not Choosing: What a World Model Needs to Keep a VLA Policy Safe, [GitHub](https://github.com/thanish009/detecting-is-not-choosing)
   **Evaluation**
+- [arXiv 2026.11.20](https://arxiv.org/abs/2611.28411), ScaleEvals: Scaling Generalist Policy Evaluation through Reset-Free Autonomous Play
+  **Task · Manipulation**
 - [arXiv 2026.11.20](https://arxiv.org/abs/2611.27467), ROSWORLD: When Digital Task Competence Meets Physical Execution, [GitHub](https://github.com/Miles629/ROSWORLD)
   **Evaluation**
 - [arXiv 2026.11.20](https://arxiv.org/abs/2611.27306), γ-Scape: An Agent-Centric World for Mobile Embodied Intelligence
@@ -1717,7 +1719,7 @@ These works evaluate capabilities across architectures or study components such 
   **Task · Interaction & Collaboration**
 - [arXiv 2026.10.15](https://arxiv.org/abs/2610.22736), Spatial Memory by Agents, for Agents, [GitHub](https://github.com/BA-FA-3344/BA-FA-3344.github.io)
   **Evaluation**
-- [arXiv 2026.10.15](https://arxiv.org/abs/2610.22471), Has GPT-6-Astra Achieved Embodied Intelligence?, [GitHub](https://github.com/OpenSenseNova/SenseNova-RoboRSI), [X · SenseTime’s RoboRSI-27B real-arm release and VLA/code switching](https://x.com/SenseTime_AI/status/2125586674830959069) (409 likes · 566,658 views · Nov 28, 2026)
+- [arXiv 2026.10.15](https://arxiv.org/abs/2610.22471), Has GPT-6-Astra Achieved Embodied Intelligence?, [GitHub](https://github.com/OpenSenseNova/SenseNova-RoboRSI), [X · SenseTime’s RoboRSI-27B real-arm release and VLA/code switching](https://x.com/SenseTime_AI/status/2125586674830959069) (411 likes · 568,424 views · Nov 29, 2026)
   **Evaluation**
 - [arXiv 2026.10.14](https://arxiv.org/abs/2610.20442), Towards Agentic Robots: Model, Data, Environment, and Harness, [GitHub](https://github.com/chonghanqin/Awesome-Agentic-Robots)
   **Survey scope**
