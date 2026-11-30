@@ -33,6 +33,10 @@ S1 is the policy or skill that turns a goal into robot motion. Each paper appear
 
 The agent issues robot commands or generates the control program that executes them.
 
+- [arXiv 2026.11.27](https://arxiv.org/abs/2611.36834), HoloNav-0: Specialist Foundation Models as Tools for Generalist Navigation
+  **Task · Locomotion & Navigation**
+- [arXiv 2026.11.26](https://arxiv.org/abs/2611.36564), LEAP: Lean as Policy for Verifiable Robot Control
+  **Task · Manipulation**
 - 🌟[arXiv 2026.11.25](https://arxiv.org/abs/2611.34115), A Simple Yet Effective Agent for Open-World Aerial Object Search, [GitHub](https://github.com/beilu-zhuma/SimpleUAV)
   **Task · Locomotion & Navigation**
 - [arXiv 2026.11.25](https://arxiv.org/abs/2611.33911), CoTAMP: Cooperative Task and Motion Planning for Quadruped Robots with Large Language Models, [website](https://woojin8098.github.io/CoTAMP/), [GitHub](https://github.com/Woojin8098/CoTAMP)
@@ -264,6 +268,20 @@ The agent issues robot commands or generates the control program that executes t
 
 The agent selects, sequences or supervises existing skills or policies. The executor translates each subgoal into motion.
 
+- [arXiv 2026.11.27](https://arxiv.org/abs/2611.37673), Where Do You Mean? Relational Belief Communication for Functional Robot Cooperation
+  **Task · Manipulation + Interaction & Collaboration**
+- [arXiv 2026.11.27](https://arxiv.org/abs/2611.37799), Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots
+  **Task · Manipulation + Locomotion & Navigation + Loco-Manipulation**
+- [arXiv 2026.11.27](https://arxiv.org/abs/2611.37830), Metric-VLA: Closing the Loop Between 3D Object Pose and Action, [website](https://colin-de.github.io/Metric-VLA/)
+  **Task · Manipulation**
+- [arXiv 2026.11.27](https://arxiv.org/abs/2611.37941), COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields, [website](https://compass-field.github.io/)
+  **Task · Manipulation**
+- 🌟[arXiv 2026.11.27](https://arxiv.org/abs/2611.37955), Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments, [website](https://belief-act.github.io/), [GitHub](https://github.com/andyhandsom6/BeliefAct)
+  **Task · Manipulation + Loco-Manipulation**
+- [arXiv 2026.11.26](https://arxiv.org/abs/2611.35981), Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation
+  **Task · Manipulation**
+- [arXiv 2026.11.26](https://arxiv.org/abs/2611.36101), MoMa-MO: LLM-Guided Mobile Manipulation Among Movable Obstacles with Attribute-Grounded Obstacle Memory
+  **Task · Loco-Manipulation**
 - [arXiv 2026.11.25](https://arxiv.org/abs/2611.34914), Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs
   **Task · Manipulation**
 - [arXiv 2026.11.25](https://arxiv.org/abs/2611.34778), Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents
@@ -967,6 +985,16 @@ The agent selects, sequences or supervises existing skills or policies. The exec
 
 The agent builds or improves a separate robot policy or reusable skill through data collection, feedback, program revision or training.
 
+- [arXiv 2026.11.27](https://arxiv.org/abs/2611.36808), Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents
+  **Task · Manipulation**
+- [arXiv 2026.11.27](https://arxiv.org/abs/2611.36868), Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation
+  **Task · Manipulation**
+- [arXiv 2026.11.27](https://arxiv.org/abs/2611.37676), Structuring Robotic Harnesses Through Adversarial and Collaborative Play
+  **Task · Manipulation**
+- [arXiv 2026.11.27](https://arxiv.org/abs/2611.37700), RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation, [X · Haifeng Zhang’s whole-home scene generation preview](https://x.com/henrycorld/status/2126998288524345408) (86 likes · 6,861 views · Nov 30, 2026)
+  **Task · Loco-Manipulation**
+- [arXiv 2026.11.26](https://arxiv.org/abs/2611.36418), RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation, [website](https://roboexpand.github.io/), [GitHub](https://github.com/RoboExpand/roboexpand.github.io)
+  **Task · Manipulation**
 - [arXiv 2026.11.25](https://arxiv.org/abs/2611.34864), RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies
   **Task · Manipulation**
 - [arXiv 2026.11.25](https://arxiv.org/abs/2611.33560), Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery
@@ -1382,7 +1410,7 @@ The model that reasons about the task is trained to produce robot actions or exe
   **Task · Manipulation**
 - [arXiv 2026.11.14](https://arxiv.org/abs/2611.19287), VLN-Flash: Parallel Action Decoding with Adaptive Execution for Vision-and-Language Navigation
   **Task · Locomotion & Navigation**
-- 🌟[arXiv 2026.11.13](https://arxiv.org/abs/2611.18562), Training Reasoning Models in Simulation to Natively Use Real Robots, [website](https://mit-han-lab.github.io/pear-blog/), [code](https://github.com/mit-han-lab/pear), [X · Kunjun Li’s SpecPilot acceleration test on PEAR](https://x.com/li_kunjun/status/2122455601116856815) (214 likes · 16,966 views · Nov 29, 2026)
+- 🌟[arXiv 2026.11.13](https://arxiv.org/abs/2611.18562), Training Reasoning Models in Simulation to Natively Use Real Robots, [website](https://mit-han-lab.github.io/pear-blog/), [code](https://github.com/mit-han-lab/pear), [X · Kunjun Li’s SpecPilot acceleration test on PEAR](https://x.com/li_kunjun/status/2122455601116856815) (214 likes · 16,979 views · Nov 30, 2026)
   **Task · Manipulation**
 - [arXiv 2026.11.12](https://arxiv.org/abs/2611.17442), Racing the Clock: Teaching VLNs Budget-Conditioned Object Search, [GitHub](https://github.com/GoldenGait/racing-the-clock)
   **Task · Locomotion & Navigation**
@@ -1517,6 +1545,14 @@ The model that reasons about the task is trained to produce robot actions or exe
 
 These works evaluate capabilities across architectures or study components such as perception, simulators, robot design and safety.
 
+- [arXiv 2026.11.27](https://arxiv.org/abs/2611.37041), RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies
+  **Task · Manipulation**
+- [arXiv 2026.11.27](https://arxiv.org/abs/2611.37053), EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?
+  **Evaluation**
+- [arXiv 2026.11.27](https://arxiv.org/abs/2611.37509), How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents
+  **Evaluation**
+- [arXiv 2026.11.26](https://arxiv.org/abs/2611.36670), LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?
+  **Task · Manipulation**
 - [arXiv 2026.11.25](https://arxiv.org/abs/2611.34297), BOT-Scale: A Traceable Evaluation Methodology for Robotic Manipulation
   **Task · Manipulation**
 - [arXiv 2026.11.25](https://arxiv.org/abs/2611.34328), LUDIUS: A Benchmark for Embodied Social Intelligence in Everyday Human-Robot Interactions, [GitHub](https://github.com/ludo-robotics-ai/ludius-bench)
@@ -1719,7 +1755,7 @@ These works evaluate capabilities across architectures or study components such 
   **Task · Interaction & Collaboration**
 - [arXiv 2026.10.15](https://arxiv.org/abs/2610.22736), Spatial Memory by Agents, for Agents, [GitHub](https://github.com/BA-FA-3344/BA-FA-3344.github.io)
   **Evaluation**
-- [arXiv 2026.10.15](https://arxiv.org/abs/2610.22471), Has GPT-6-Astra Achieved Embodied Intelligence?, [GitHub](https://github.com/OpenSenseNova/SenseNova-RoboRSI), [X · SenseTime’s RoboRSI-27B real-arm release and VLA/code switching](https://x.com/SenseTime_AI/status/2125586674830959069) (411 likes · 568,424 views · Nov 29, 2026)
+- [arXiv 2026.10.15](https://arxiv.org/abs/2610.22471), Has GPT-6-Astra Achieved Embodied Intelligence?, [GitHub](https://github.com/OpenSenseNova/SenseNova-RoboRSI), [X · SenseTime’s RoboRSI-27B real-arm release and VLA/code switching](https://x.com/SenseTime_AI/status/2125586674830959069) (410 likes · 601,555 views · Nov 30, 2026)
   **Evaluation**
 - [arXiv 2026.10.14](https://arxiv.org/abs/2610.20442), Towards Agentic Robots: Model, Data, Environment, and Harness, [GitHub](https://github.com/chonghanqin/Awesome-Agentic-Robots)
   **Survey scope**
