@@ -33,6 +33,8 @@ S1 is the policy or skill that turns a goal into robot motion. Each paper appear
 
 The agent issues robot commands or generates the control program that executes them.
 
+- [arXiv 2026.12.01](https://arxiv.org/abs/2612.01109), TouchMem: Improving Embodied Coding Agents with Tactile Memory
+  **Task · Manipulation**
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.36834), HoloNav-0: Specialist Foundation Models as Tools for Generalist Navigation
   **Task · Locomotion & Navigation**
 - [arXiv 2026.11.26](https://arxiv.org/abs/2611.36564), LEAP: Lean as Policy for Verifiable Robot Control
@@ -268,6 +270,14 @@ The agent issues robot commands or generates the control program that executes t
 
 The agent selects, sequences or supervises existing skills or policies. The executor translates each subgoal into motion.
 
+- [arXiv 2026.12.01](https://arxiv.org/abs/2612.01123), DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models
+  **Task · Loco-Manipulation**
+- 🌟[arXiv 2026.12.01](https://arxiv.org/abs/2612.01281), HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation, [GitHub](https://github.com/YiFei632/HarnessNav-0)
+  **Task · Locomotion & Navigation**
+- [arXiv 2026.12.01](https://arxiv.org/abs/2612.02446), WASD: Writing Agents Steer Dreams, [website](https://wasd-tasl.github.io/), [GitHub](https://github.com/WASD-TASL/WASD-TASL.github.io)
+  **Task · Manipulation**
+- [arXiv 2026.11.30](https://arxiv.org/abs/2611.41507), RoboNoid: Scaling Humanoid Intelligence through Agentic Composition and Adaptation, [GitHub](https://github.com/BAAI-Agents/RoboNoid)
+  **Task · Loco-Manipulation + Interaction & Collaboration**
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41697), WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception
   **Task · Loco-Manipulation**
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41634), SkilledVLA: Integrating Classical Skills into Vision-Language-Action Models, [website](https://rumilog.github.io/skilledvla/)
@@ -989,6 +999,16 @@ The agent selects, sequences or supervises existing skills or policies. The exec
 
 The agent builds or improves a separate robot policy or reusable skill through data collection, feedback, program revision or training.
 
+- [Project release 2026.12.02](https://cleo.blog/), Cléo: From Robot-Use To Robot-Dev Agents, [X · Wenli Xiao’s simulation/data/policy development loop and real-time deployment](https://x.com/_wenlixiao/status/2127845916606660813) (429 likes · 53,082 views · Dec 2, 2026)
+  **Task · Manipulation + Interaction & Collaboration**
+- 🌟[arXiv 2026.12.01](https://arxiv.org/abs/2612.01893), KnowinAgent-for-RoboDojo Technical Report, [website](https://robo-harness.github.io/KnowinAgent-for-RoboDojo/), [GitHub](https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo)
+  **Task · Manipulation**
+- [arXiv 2026.12.01](https://arxiv.org/abs/2612.00846), ORCAs: Orchestrated Coding Agents for Scalable Demonstration Generation via Planning Program Synthesis
+  **Task · Manipulation**
+- [arXiv 2026.12.01](https://arxiv.org/abs/2612.01632), Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data
+  **Task · Loco-Manipulation**
+- [arXiv 2026.12.01](https://arxiv.org/abs/2612.02290), GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots, [website](https://gigaevo-robotics.github.io)
+  **Task · Manipulation + Loco-Manipulation**
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41846), Harness²: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation
   **Task · Manipulation**
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.36808), Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents
@@ -1418,7 +1438,7 @@ The model that reasons about the task is trained to produce robot actions or exe
   **Task · Manipulation**
 - [arXiv 2026.11.14](https://arxiv.org/abs/2611.19287), VLN-Flash: Parallel Action Decoding with Adaptive Execution for Vision-and-Language Navigation
   **Task · Locomotion & Navigation**
-- 🌟[arXiv 2026.11.13](https://arxiv.org/abs/2611.18562), Training Reasoning Models in Simulation to Natively Use Real Robots, [website](https://mit-han-lab.github.io/pear-blog/), [code](https://github.com/mit-han-lab/pear), [X · Kunjun Li’s SpecPilot acceleration test on PEAR](https://x.com/li_kunjun/status/2122455601116856815) (215 likes · 17,003 views · Dec 1, 2026)
+- 🌟[arXiv 2026.11.13](https://arxiv.org/abs/2611.18562), Training Reasoning Models in Simulation to Natively Use Real Robots, [website](https://mit-han-lab.github.io/pear-blog/), [code](https://github.com/mit-han-lab/pear)
   **Task · Manipulation**
 - [arXiv 2026.11.12](https://arxiv.org/abs/2611.17442), Racing the Clock: Teaching VLNs Budget-Conditioned Object Search, [GitHub](https://github.com/GoldenGait/racing-the-clock)
   **Task · Locomotion & Navigation**
@@ -1553,6 +1573,10 @@ The model that reasons about the task is trained to produce robot actions or exe
 
 These works evaluate capabilities across architectures or study components such as perception, simulators, robot design and safety.
 
+- 🌟[arXiv 2026.12.01](https://arxiv.org/abs/2612.00957), RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?, [website](https://robosimready.github.io/), [GitHub](https://github.com/RoboSimReady/code)
+  **Evaluation**
+- 🌟[arXiv 2026.12.01](https://arxiv.org/abs/2612.02012), RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents, [website](https://fudancvl.github.io/robotics/roboescape/), [GitHub](https://github.com/FudanCVL/roboescape)
+  **Task · Loco-Manipulation**
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41757), WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation, [website](https://alibaba-damo-academy.github.io/WorldOlympiad/), [GitHub](https://github.com/alibaba-damo-academy/WorldOlympiad)
   **Evaluation**
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.37041), RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies
