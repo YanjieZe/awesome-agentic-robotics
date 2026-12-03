@@ -270,6 +270,15 @@ The agent issues robot commands or generates the control program that executes t
 
 The agent selects, sequences or supervises existing skills or policies. The executor translates each subgoal into motion.
 
+- [arXiv 2026.12.02](https://arxiv.org/abs/2612.02952), ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems
+  **Task · Locomotion & Navigation + Interaction & Collaboration**
+
+- [arXiv 2026.12.02](https://arxiv.org/abs/2612.03276), EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents
+  **Task · Manipulation + Locomotion & Navigation**
+
+- 🌟[arXiv 2026.12.02](https://arxiv.org/abs/2612.03729), ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation, [GitHub](https://github.com/Gamma-Robot/ActiveMoMa)
+  **Task · Loco-Manipulation**
+
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.01123), DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models
   **Task · Loco-Manipulation**
 - 🌟[arXiv 2026.12.01](https://arxiv.org/abs/2612.01281), HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation, [GitHub](https://github.com/YiFei632/HarnessNav-0)
@@ -999,7 +1008,10 @@ The agent selects, sequences or supervises existing skills or policies. The exec
 
 The agent builds or improves a separate robot policy or reusable skill through data collection, feedback, program revision or training.
 
-- [Project release 2026.12.02](https://cleo.blog/), Cléo: From Robot-Use To Robot-Dev Agents, [X · Wenli Xiao’s simulation/data/policy development loop and real-time deployment](https://x.com/_wenlixiao/status/2127845916606660813) (429 likes · 53,082 views · Dec 2, 2026)
+- 🌟[arXiv 2026.12.02](https://arxiv.org/abs/2612.03411), USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation, [GitHub](https://github.com/NVlabs/USDCraft)
+  **Task · Manipulation**
+
+- [Project release 2026.12.02](https://cleo.blog/), Cléo: From Robot-Use To Robot-Dev Agents, [X · Wenli Xiao’s simulation/data/policy development loop and real-time deployment](https://x.com/_wenlixiao/status/2127845916606660813) (547 likes · 85,028 views · Dec 3, 2026)
   **Task · Manipulation + Interaction & Collaboration**
 - 🌟[arXiv 2026.12.01](https://arxiv.org/abs/2612.01893), KnowinAgent-for-RoboDojo Technical Report, [website](https://robo-harness.github.io/KnowinAgent-for-RoboDojo/), [GitHub](https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo)
   **Task · Manipulation**
@@ -1384,6 +1396,12 @@ The agent builds or improves a separate robot policy or reusable skill through d
 
 The model that reasons about the task is trained to produce robot actions or executable action programs.
 
+- [arXiv 2026.12.02](https://arxiv.org/abs/2612.03209), AUC-CoT: Action-Uncertainty-Conditioned Chain-of-Thought Reasoning for Vision-Language-Action Models
+  **Task · Manipulation**
+
+- [arXiv 2026.12.02](https://arxiv.org/abs/2612.03534), LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning, [website](https://jwbkim.github.io/longcontextvla/), [GitHub](https://github.com/jwbkim/longcontextvla-code), [X · Ji Woong Kim’s cached visual memory and parallel reasoning/action decoding](https://x.com/jwbkim/status/2127572315449983050) (234 likes · 16,587 views · Dec 3, 2026)
+  **Task · Manipulation**
+
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41797), RoMA: VLM as Universal Robot Policy via Environment Scaling, [website](https://vlm-as-policy.github.io/RoMA)
   **Task · Manipulation**
 - [arXiv 2026.11.25](https://arxiv.org/abs/2611.34352), Beyond Natural-Language Instructions: Temporal Logic as a Task Language for VLA Models with Visual-Logical Fusion
@@ -1572,6 +1590,15 @@ The model that reasons about the task is trained to produce robot actions or exe
 ## Related evaluations and resources
 
 These works evaluate capabilities across architectures or study components such as perception, simulators, robot design and safety.
+
+- [arXiv 2026.12.02](https://arxiv.org/abs/2612.03110), InterTrojan: Interaction-Aware Backdoor Attacks on Multi-Agent Vision-Language-Action Systems
+  **Evaluation**
+
+- 🌟[arXiv 2026.12.02](https://arxiv.org/abs/2612.03204), Measuring Agentic Physical Reasoning, [GitHub](https://github.com/Kyunnilee/apro)
+  **Evaluation**
+
+- [arXiv 2026.12.02](https://arxiv.org/abs/2612.03452), Robot Control Does Not Make Agents More Robust to Visual Attacks
+  **Evaluation**
 
 - 🌟[arXiv 2026.12.01](https://arxiv.org/abs/2612.00957), RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?, [website](https://robosimready.github.io/), [GitHub](https://github.com/RoboSimReady/code)
   **Evaluation**
@@ -1905,7 +1932,7 @@ These works evaluate capabilities across architectures or study components such 
   **Task · Interaction & Collaboration**
 - [arXiv 2026.07.08](https://arxiv.org/abs/2607.07459), EmbodiedGen V2: An Agentic, Simulation-Ready 3D World Engine for Embodied AI, [GitHub](https://github.com/HorizonRobotics/EmbodiedGen)
   **Evaluation**
-- [arXiv 2026.07.05](https://arxiv.org/abs/2607.04434), RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies, [GitHub](https://github.com/RoboDojo-Benchmark/RoboDojo), [X · Bo Peng’s simulator and scoring audit](https://x.com/Builtin_Pb/status/2122864201521631480) (171 likes · 37,217 views · Nov 20, 2026), [X · Waddle Labs’ cloud-agent/local-policy RoboDojo-RC release](https://x.com/theWaddleLabs/status/2123886705824452927) (428 likes · 36,987 views · Nov 21, 2026), [X · Hao AI Lab’s asynchronous real-robot execution and benchmark timing audit](https://x.com/haoailab/status/2123593596918235515) (194 likes · 17,906 views · Nov 25, 2026)
+- [arXiv 2026.07.05](https://arxiv.org/abs/2607.04434), RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies, [GitHub](https://github.com/RoboDojo-Benchmark/RoboDojo), [X · Waddle Labs’ cloud-agent/local-policy RoboDojo-RC release](https://x.com/theWaddleLabs/status/2123886705824452927) (428 likes · 36,987 views · Nov 21, 2026), [X · Hao AI Lab’s asynchronous real-robot execution and benchmark timing audit](https://x.com/haoailab/status/2123593596918235515) (194 likes · 17,906 views · Nov 25, 2026)
   **Task · Manipulation**
 - [arXiv 2026.06.30](https://arxiv.org/abs/2607.00218), EgoSafetyBench: A Diagnostic Egocentric Video Benchmark for Evaluating Embodied VLMs as Runtime Safety Guards, [GitHub](https://github.com/AIM-Intelligence/EgoSafetyBench)
   **Evaluation**
