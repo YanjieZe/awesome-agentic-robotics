@@ -33,6 +33,12 @@ S1 is the policy or skill that turns a goal into robot motion. Each paper appear
 
 The agent issues robot commands or generates the control program that executes them.
 
+- 🌟[arXiv 2026.12.03](https://arxiv.org/abs/2612.05002), Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents, [GitHub](https://github.com/Harbara-Ai/ManipISA)
+  **Task · Manipulation**
+
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.05553), World as Interface: Unlocking Frontier Agents for Embodied Navigation through Interactive 3D Worlds
+  **Task · Locomotion & Navigation**
+
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.01109), TouchMem: Improving Embodied Coding Agents with Tactile Memory
   **Task · Manipulation**
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.36834), HoloNav-0: Specialist Foundation Models as Tools for Generalist Navigation
@@ -269,6 +275,15 @@ The agent issues robot commands or generates the control program that executes t
 ## Agent Controls Policies
 
 The agent selects, sequences or supervises existing skills or policies. The executor translates each subgoal into motion.
+
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.05107), HandoffSelect: External Skill Retrieval and World-Model-Guided Selection for Robotic Manipulation
+  **Task · Manipulation**
+
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.05148), CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning
+  **Task · Manipulation**
+
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.05833), ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors, [X · Sehoon Ha’s on-demand reasoning and silent motion adaptation demos](https://x.com/sehoonha/status/2128517844937613351) (54 likes · 5,354 views · Dec 4, 2026)
+  **Task · Loco-Manipulation**
 
 - [arXiv 2026.12.02](https://arxiv.org/abs/2612.02952), ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems
   **Task · Locomotion & Navigation + Interaction & Collaboration**
@@ -1008,10 +1023,22 @@ The agent selects, sequences or supervises existing skills or policies. The exec
 
 The agent builds or improves a separate robot policy or reusable skill through data collection, feedback, program revision or training.
 
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.04896), PAT: A Local Physical Agent That Teaches Its Own VLA, [website](https://lukelin-web.github.io/pat-website/)
+  **Task · Manipulation**
+
+- 🌟[arXiv 2026.12.03](https://arxiv.org/abs/2612.05022), Diagnosis-Guided Recovery from Curriculum Stalls in Agentic Robot Reinforcement Learning, [website](https://huiyang0613.github.io/CADRE-page/), [GitHub](https://github.com/huiyang0613/CADRE)
+  **Task · Manipulation**
+
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.05579), Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning
+  **Task · Manipulation**
+
+- 🌟[arXiv 2026.12.03](https://arxiv.org/abs/2612.06252), Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates, [GitHub](https://github.com/XinyueZhuXY/agentic-data-curation)
+  **Task · Manipulation**
+
 - 🌟[arXiv 2026.12.02](https://arxiv.org/abs/2612.03411), USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation, [GitHub](https://github.com/NVlabs/USDCraft)
   **Task · Manipulation**
 
-- [Project release 2026.12.02](https://cleo.blog/), Cléo: From Robot-Use To Robot-Dev Agents, [X · Wenli Xiao’s simulation/data/policy development loop and real-time deployment](https://x.com/_wenlixiao/status/2127845916606660813) (547 likes · 85,028 views · Dec 3, 2026)
+- [Project release 2026.12.02](https://cleo.blog/), Cléo: From Robot-Use To Robot-Dev Agents, [X · Wenli Xiao’s simulation/data/policy development loop and real-time deployment](https://x.com/_wenlixiao/status/2127845916606660813) (568 likes · 94,800 views · Dec 4, 2026)
   **Task · Manipulation + Interaction & Collaboration**
 - 🌟[arXiv 2026.12.01](https://arxiv.org/abs/2612.01893), KnowinAgent-for-RoboDojo Technical Report, [website](https://robo-harness.github.io/KnowinAgent-for-RoboDojo/), [GitHub](https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo)
   **Task · Manipulation**
@@ -1396,11 +1423,26 @@ The agent builds or improves a separate robot policy or reusable skill through d
 
 The model that reasons about the task is trained to produce robot actions or executable action programs.
 
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.05163), From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training
+  **Task · Manipulation + Locomotion & Navigation**
+
+- 🌟[arXiv 2026.12.03](https://arxiv.org/abs/2612.05733), Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models, [GitHub](https://github.com/adaptive-vla-reasoning/adaptive-vla-reasoning)
+  **Task · Manipulation**
+
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.06021), Fast-RUA: Post-Training a Real-Time Robot-Use Agent, [GitHub](https://github.com/roboterax/Fast-RUA)
+  **Task · Manipulation**
+
+- 🌟[arXiv 2026.12.03](https://arxiv.org/abs/2612.06090), SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning, [GitHub](https://github.com/Sage-PhysicalAI/SageVLA-A-series)
+  **Task · Manipulation**
+
 - [arXiv 2026.12.02](https://arxiv.org/abs/2612.03209), AUC-CoT: Action-Uncertainty-Conditioned Chain-of-Thought Reasoning for Vision-Language-Action Models
   **Task · Manipulation**
 
 - [arXiv 2026.12.02](https://arxiv.org/abs/2612.03534), LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning, [website](https://jwbkim.github.io/longcontextvla/), [GitHub](https://github.com/jwbkim/longcontextvla-code), [X · Ji Woong Kim’s cached visual memory and parallel reasoning/action decoding](https://x.com/jwbkim/status/2127572315449983050) (234 likes · 16,587 views · Dec 3, 2026)
   **Task · Manipulation**
+
+- [arXiv 2026.12.02](https://arxiv.org/abs/2612.04358), SomaWAM: Learning How the Body Meets the World, [website](https://wang-yinxi.github.io/SomaWAM/)
+  **Task · Loco-Manipulation**
 
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41797), RoMA: VLM as Universal Robot Policy via Environment Scaling, [website](https://vlm-as-policy.github.io/RoMA)
   **Task · Manipulation**
@@ -1590,6 +1632,12 @@ The model that reasons about the task is trained to produce robot actions or exe
 ## Related evaluations and resources
 
 These works evaluate capabilities across architectures or study components such as perception, simulators, robot design and safety.
+
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.05836), Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures, [GitHub](https://github.com/Gariscat/beyond-motion-execution)
+  **Evaluation**
+
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.06301), Agentic Policies: A Tutorial, [website](https://agenticpolicies.org)
+  **Survey scope**
 
 - [arXiv 2026.12.02](https://arxiv.org/abs/2612.03110), InterTrojan: Interaction-Aware Backdoor Attacks on Multi-Agent Vision-Language-Action Systems
   **Evaluation**
