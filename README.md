@@ -33,11 +33,17 @@ S1 is the policy or skill that turns a goal into robot motion. Each paper appear
 
 The agent issues robot commands or generates the control program that executes them.
 
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.04919), Post-Grasp Retrieval in Cluttered Scenes via Zero-Shot VLM-guided Spatial Reasoning and Active Perception, [GitHub](https://github.com/HFTshoon/post-grasp-retrieval)
+  **Task · Manipulation**
+
 - 🌟[arXiv 2026.12.03](https://arxiv.org/abs/2612.05002), Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents, [GitHub](https://github.com/Harbara-Ai/ManipISA)
   **Task · Manipulation**
 
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.05553), World as Interface: Unlocking Frontier Agents for Embodied Navigation through Interactive 3D Worlds
   **Task · Locomotion & Navigation**
+
+- [arXiv 2026.12.01](https://arxiv.org/abs/2612.01225), SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation
+  **Task · Manipulation**
 
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.01109), TouchMem: Improving Embodied Coding Agents with Tactile Memory
   **Task · Manipulation**
@@ -293,6 +299,9 @@ The agent selects, sequences or supervises existing skills or policies. The exec
 
 - 🌟[arXiv 2026.12.02](https://arxiv.org/abs/2612.03729), ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation, [GitHub](https://github.com/Gamma-Robot/ActiveMoMa)
   **Task · Loco-Manipulation**
+
+- 🌟[arXiv 2026.12.01](https://arxiv.org/abs/2612.04415), InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning, [website](https://InSync-robotics.github.io), [GitHub](https://github.com/InSync-robotics/InSync)
+  **Task · Manipulation + Locomotion & Navigation**
 
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.01123), DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models
   **Task · Loco-Manipulation**
@@ -1023,6 +1032,9 @@ The agent selects, sequences or supervises existing skills or policies. The exec
 
 The agent builds or improves a separate robot policy or reusable skill through data collection, feedback, program revision or training.
 
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.06259), Language to Co-Design (L2D): Towards Self Evolving Robots, [website](https://an-axolotl.github.io/Language-Co-Design/), [GitHub](https://github.com/An-Axolotl/Language-Co-Design)
+  **Task · Locomotion & Navigation + Manipulation**
+
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.04896), PAT: A Local Physical Agent That Teaches Its Own VLA, [website](https://lukelin-web.github.io/pat-website/)
   **Task · Manipulation**
 
@@ -1038,7 +1050,7 @@ The agent builds or improves a separate robot policy or reusable skill through d
 - 🌟[arXiv 2026.12.02](https://arxiv.org/abs/2612.03411), USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation, [GitHub](https://github.com/NVlabs/USDCraft)
   **Task · Manipulation**
 
-- [Project release 2026.12.02](https://cleo.blog/), Cléo: From Robot-Use To Robot-Dev Agents, [X · Wenli Xiao’s simulation/data/policy development loop and real-time deployment](https://x.com/_wenlixiao/status/2127845916606660813) (568 likes · 94,800 views · Dec 4, 2026)
+- [Project release 2026.12.02](https://cleo.blog/), Cléo: From Robot-Use To Robot-Dev Agents, [X · Wenli Xiao’s simulation/data/policy development loop and real-time deployment](https://x.com/_wenlixiao/status/2127845916606660813) (573 likes · 102,488 views · Dec 6, 2026)
   **Task · Manipulation + Interaction & Collaboration**
 - 🌟[arXiv 2026.12.01](https://arxiv.org/abs/2612.01893), KnowinAgent-for-RoboDojo Technical Report, [website](https://robo-harness.github.io/KnowinAgent-for-RoboDojo/), [GitHub](https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo)
   **Task · Manipulation**
@@ -1444,6 +1456,9 @@ The model that reasons about the task is trained to produce robot actions or exe
 - [arXiv 2026.12.02](https://arxiv.org/abs/2612.04358), SomaWAM: Learning How the Body Meets the World, [website](https://wang-yinxi.github.io/SomaWAM/)
   **Task · Loco-Manipulation**
 
+- [arXiv 2026.12.01](https://arxiv.org/abs/2612.02557), Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning
+  **Task · Manipulation**
+
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41797), RoMA: VLM as Universal Robot Policy via Environment Scaling, [website](https://vlm-as-policy.github.io/RoMA)
   **Task · Manipulation**
 - [arXiv 2026.11.25](https://arxiv.org/abs/2611.34352), Beyond Natural-Language Instructions: Temporal Logic as a Task Language for VLA Models with Visual-Logical Fusion
@@ -1633,6 +1648,9 @@ The model that reasons about the task is trained to produce robot actions or exe
 
 These works evaluate capabilities across architectures or study components such as perception, simulators, robot design and safety.
 
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.05648), Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement
+  **Evaluation**
+
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.05836), Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures, [GitHub](https://github.com/Gariscat/beyond-motion-execution)
   **Evaluation**
 
@@ -1732,7 +1750,7 @@ These works evaluate capabilities across architectures or study components such 
   **Evaluation**
 - [arXiv 2026.11.19](https://arxiv.org/abs/2611.26565), PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity
   **Evaluation**
-- 🌟[arXiv 2026.11.19](https://arxiv.org/abs/2611.26613), AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control, [website](https://adu2021.github.io/blog/AgentRoboCritic/), [GitHub](https://github.com/cxcscmu/AgentRoboCritic), [X · Yiyang Du’s intent-grounded action critique thread](https://x.com/YiyangDu21/status/2123827430179713154) (74 likes · 6,642 views · Nov 27, 2026)
+- 🌟[arXiv 2026.11.19](https://arxiv.org/abs/2611.26613), AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control, [website](https://adu2021.github.io/blog/AgentRoboCritic/), [GitHub](https://github.com/cxcscmu/AgentRoboCritic)
   **Evaluation**
 - [arXiv 2026.11.18](https://arxiv.org/abs/2611.24778), Counterfactual World Models: JEPAs That Reason About "What If"
   **Evaluation**
@@ -1980,7 +1998,7 @@ These works evaluate capabilities across architectures or study components such 
   **Task · Interaction & Collaboration**
 - [arXiv 2026.07.08](https://arxiv.org/abs/2607.07459), EmbodiedGen V2: An Agentic, Simulation-Ready 3D World Engine for Embodied AI, [GitHub](https://github.com/HorizonRobotics/EmbodiedGen)
   **Evaluation**
-- [arXiv 2026.07.05](https://arxiv.org/abs/2607.04434), RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies, [GitHub](https://github.com/RoboDojo-Benchmark/RoboDojo), [X · Waddle Labs’ cloud-agent/local-policy RoboDojo-RC release](https://x.com/theWaddleLabs/status/2123886705824452927) (428 likes · 36,987 views · Nov 21, 2026), [X · Hao AI Lab’s asynchronous real-robot execution and benchmark timing audit](https://x.com/haoailab/status/2123593596918235515) (194 likes · 17,906 views · Nov 25, 2026)
+- [arXiv 2026.07.05](https://arxiv.org/abs/2607.04434), RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies, [GitHub](https://github.com/RoboDojo-Benchmark/RoboDojo)
   **Task · Manipulation**
 - [arXiv 2026.06.30](https://arxiv.org/abs/2607.00218), EgoSafetyBench: A Diagnostic Egocentric Video Benchmark for Evaluating Embodied VLMs as Runtime Safety Guards, [GitHub](https://github.com/AIM-Intelligence/EgoSafetyBench)
   **Evaluation**
