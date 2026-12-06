@@ -32,7 +32,7 @@
 <text x="318" y="403" font-size="19" fill="#166f65" text-anchor="start">control</text>
 <text x="578" y="403" font-size="15" fill="#183649" text-anchor="end">6%</text>
 <text x="612" y="69" font-size="18" fill="#183649" text-anchor="start">2026-09 to 2026-11</text>
-<text x="612" y="93" font-size="14" fill="#183649" text-anchor="start">592 publications</text>
+<text x="612" y="93" font-size="14" fill="#183649" text-anchor="start">598 publications</text>
 <text x="612" y="139" font-size="27" fill="#166f65" text-anchor="start">manipulation</text>
 <text x="872" y="139" font-size="15" fill="#183649" text-anchor="end">17%</text>
 <text x="612" y="183" font-size="21" fill="#166f65" text-anchor="start">navigation</text>
@@ -45,6 +45,6 @@
 <text x="872" y="315" font-size="15" fill="#183649" text-anchor="end">7%</text>
 <text x="612" y="359" font-size="19" fill="#166f65" text-anchor="start">action</text>
 <text x="872" y="359" font-size="15" fill="#183649" text-anchor="end">6%</text>
-<text x="612" y="403" font-size="19" fill="#166f65" text-anchor="start">long-horizon</text>
+<text x="612" y="403" font-size="19" fill="#166f65" text-anchor="start">harness</text>
 <text x="872" y="403" font-size="15" fill="#183649" text-anchor="end">6%</text>
 <text x="24" y="455" font-size="15" fill="#183649" text-anchor="start">Share of titles containing each term. Three complete months per column. Common field words omitted.</text></svg>

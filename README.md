@@ -42,11 +42,17 @@ The agent issues robot commands or generates the control program that executes t
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.05553), World as Interface: Unlocking Frontier Agents for Embodied Navigation through Interactive 3D Worlds
   **Task · Locomotion & Navigation**
 
+- [arXiv 2026.12.02](https://arxiv.org/abs/2612.02981), ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation
+  **Task · Loco-Manipulation**
+
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.01225), SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation
   **Task · Manipulation**
 
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.01109), TouchMem: Improving Embodied Coding Agents with Tactile Memory
   **Task · Manipulation**
+- [arXiv 2026.11.29](https://arxiv.org/abs/2611.39655), EmbodiedBrain: 3D Visual Harness for Embodied Agents
+  **Task · Locomotion & Navigation**
+
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.36834), HoloNav-0: Specialist Foundation Models as Tools for Generalist Navigation
   **Task · Locomotion & Navigation**
 - [arXiv 2026.11.26](https://arxiv.org/abs/2611.36564), LEAP: Lean as Policy for Verifiable Robot Control
@@ -309,12 +315,21 @@ The agent selects, sequences or supervises existing skills or policies. The exec
   **Task · Locomotion & Navigation**
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.02446), WASD: Writing Agents Steer Dreams, [website](https://wasd-tasl.github.io/), [GitHub](https://github.com/WASD-TASL/WASD-TASL.github.io)
   **Task · Manipulation**
+- 🌟[arXiv 2026.11.30](https://arxiv.org/abs/2611.40769), RoboVerify: A Self-Verification Framework for Agentic Robotics, [website](https://roboverify.github.io/), [GitHub](https://github.com/yzliu84/RoboVerify)
+  **Task · Manipulation**
+
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41507), RoboNoid: Scaling Humanoid Intelligence through Agentic Composition and Adaptation, [GitHub](https://github.com/BAAI-Agents/RoboNoid)
   **Task · Loco-Manipulation + Interaction & Collaboration**
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41697), WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception
   **Task · Loco-Manipulation**
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41634), SkilledVLA: Integrating Classical Skills into Vision-Language-Action Models, [website](https://rumilog.github.io/skilledvla/)
   **Task · Manipulation**
+- [arXiv 2026.11.29](https://arxiv.org/abs/2611.39991), Language-Guided Hierarchical Locomotion for Small-Scale Bipedal Robots: From Reinforcement Learning to Voice-Controlled Maze Navigation
+  **Task · Locomotion & Navigation**
+
+- [arXiv 2026.11.29](https://arxiv.org/abs/2611.39194), ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video
+  **Task · Loco-Manipulation**
+
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.37673), Where Do You Mean? Relational Belief Communication for Functional Robot Cooperation
   **Task · Manipulation + Interaction & Collaboration**
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.37799), Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots
@@ -1060,6 +1075,12 @@ The agent builds or improves a separate robot policy or reusable skill through d
   **Task · Loco-Manipulation**
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.02290), GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots, [website](https://gigaevo-robotics.github.io)
   **Task · Manipulation + Loco-Manipulation**
+- [arXiv 2026.11.30](https://arxiv.org/abs/2611.40568), LabApprentice: Towards Harness-Level Recursive Self-Improvement for Wetlab Robotics
+  **Task · Manipulation**
+
+- 🌟[arXiv 2026.11.30](https://arxiv.org/abs/2611.41502), SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning, [website](https://simscale-agentic.github.io/), [GitHub](https://github.com/ARISE-Initiative/simscale), [X](https://x.com/RogerDai1217/status/2128165123982344701) — author release: agentic simulation data scaling; 571 likes, 65,453 views (checked 2026.12.06)
+  **Task · Manipulation**
+
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41846), Harness²: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation
   **Task · Manipulation**
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.36808), Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents
@@ -1435,6 +1456,9 @@ The agent builds or improves a separate robot policy or reusable skill through d
 
 The model that reasons about the task is trained to produce robot actions or executable action programs.
 
+- 🌟[Project release 2026.12.04](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf), FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning, [website](https://xiyuanyang45.github.io/FlashRobo/), [GitHub](https://github.com/xiyuanyang45/FlashRobo), [X](https://x.com/LingjieChen127/status/2128991236186910849) — author release: near-real-time reasoning policy; 328 likes, 54,832 views (checked 2026.12.06)
+  **Task · Manipulation**
+
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.05163), From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training
   **Task · Manipulation + Locomotion & Navigation**
 
@@ -1459,7 +1483,7 @@ The model that reasons about the task is trained to produce robot actions or exe
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.02557), Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning
   **Task · Manipulation**
 
-- [arXiv 2026.11.30](https://arxiv.org/abs/2611.41797), RoMA: VLM as Universal Robot Policy via Environment Scaling, [website](https://vlm-as-policy.github.io/RoMA)
+- [arXiv 2026.11.30](https://arxiv.org/abs/2611.41797), RoMA: VLM as Universal Robot Policy via Environment Scaling, [website](https://vlm-as-policy.github.io/RoMA), [X](https://x.com/liuziwei7/status/2128494022822101171) — author release: environment scaling and zero-shot transfer; 237 likes, 19,774 views (checked 2026.12.06)
   **Task · Manipulation**
 - [arXiv 2026.11.25](https://arxiv.org/abs/2611.34352), Beyond Natural-Language Instructions: Temporal Logic as a Task Language for VLA Models with Visual-Logical Fusion
   **Task · Manipulation**
@@ -1665,6 +1689,9 @@ These works evaluate capabilities across architectures or study components such 
 
 - [arXiv 2026.12.02](https://arxiv.org/abs/2612.03452), Robot Control Does Not Make Agents More Robust to Visual Attacks
   **Evaluation**
+
+- 🌟[arXiv 2026.12.01](https://arxiv.org/abs/2612.01475), PersonaRobotBench: A Benchmark for User-Preference Inference and Personalized Robot Execution, [website](https://matraix-ai.github.io/PersonaRobotBench-website/), [GitHub](https://github.com/MatrAIx-ai/PersonaRobotBench-release)
+  **Task · Interaction & Collaboration**
 
 - 🌟[arXiv 2026.12.01](https://arxiv.org/abs/2612.00957), RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?, [website](https://robosimready.github.io/), [GitHub](https://github.com/RoboSimReady/code)
   **Evaluation**
