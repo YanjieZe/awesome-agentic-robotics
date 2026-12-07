@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" font-family="Arial,sans-serif"><rect width="900" height="270" fill="#fafbf7"/><text x="24" y="35" font-size="24" fill="#183649" text-anchor="start">Papers by method</text>
-<text x="24" y="62" font-size="16" fill="#526675" text-anchor="start">793 papers in the four method sections · one primary method per paper</text>
+<text x="24" y="62" font-size="16" fill="#526675" text-anchor="start">797 papers in the four method sections · one primary method per paper</text>
 <text x="24" y="107" font-size="18" fill="#183649" text-anchor="start">Agent Controls Policies</text>
 <rect x="282" y="90" width="440" height="18" rx="3" fill="#e1ebe7"/>
-<rect x="282" y="90" width="206.41" height="18" rx="3" fill="#167466"/>
-<text x="870" y="107" font-size="18" fill="#183649" text-anchor="end">372  (46.9%)</text>
+<rect x="282" y="90" width="205.92" height="18" rx="3" fill="#167466"/>
+<text x="870" y="107" font-size="18" fill="#183649" text-anchor="end">373  (46.8%)</text>
 <text x="24" y="152" font-size="18" fill="#183649" text-anchor="start">Agent Trains Robot</text>
 <rect x="282" y="135" width="440" height="18" rx="3" fill="#e1ebe7"/>
-<rect x="282" y="135" width="109.86" height="18" rx="3" fill="#167466"/>
-<text x="870" y="152" font-size="18" fill="#183649" text-anchor="end">198  (25.0%)</text>
+<rect x="282" y="135" width="110.97" height="18" rx="3" fill="#167466"/>
+<text x="870" y="152" font-size="18" fill="#183649" text-anchor="end">201  (25.2%)</text>
 <text x="24" y="197" font-size="18" fill="#183649" text-anchor="start">Agent Uses Robot</text>
 <rect x="282" y="180" width="440" height="18" rx="3" fill="#e1ebe7"/>
-<rect x="282" y="180" width="67.69" height="18" rx="3" fill="#167466"/>
-<text x="870" y="197" font-size="18" fill="#183649" text-anchor="end">122  (15.4%)</text>
+<rect x="282" y="180" width="67.35" height="18" rx="3" fill="#167466"/>
+<text x="870" y="197" font-size="18" fill="#183649" text-anchor="end">122  (15.3%)</text>
 <text x="24" y="242" font-size="18" fill="#183649" text-anchor="start">Agent Learns to Be Robot</text>
 <rect x="282" y="225" width="440" height="18" rx="3" fill="#e1ebe7"/>
-<rect x="282" y="225" width="56.04" height="18" rx="3" fill="#167466"/>
+<rect x="282" y="225" width="55.76" height="18" rx="3" fill="#167466"/>
 <text x="870" y="242" font-size="18" fill="#183649" text-anchor="end">101  (12.7%)</text></svg>

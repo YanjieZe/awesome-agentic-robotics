@@ -288,6 +288,9 @@ The agent issues robot commands or generates the control program that executes t
 
 The agent selects, sequences or supervises existing skills or policies. The executor translates each subgoal into motion.
 
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.06597), Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution
+  **Task · Manipulation + Locomotion & Navigation**
+
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.05107), HandoffSelect: External Skill Retrieval and World-Model-Guided Selection for Robotic Manipulation
   **Task · Manipulation**
 
@@ -1046,6 +1049,15 @@ The agent selects, sequences or supervises existing skills or policies. The exec
 ## Agent Trains Robot
 
 The agent builds or improves a separate robot policy or reusable skill through data collection, feedback, program revision or training.
+
+- [arXiv 2026.12.04](https://arxiv.org/abs/2612.06980), AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments
+  **Task · Loco-Manipulation**
+
+- [arXiv 2026.12.04](https://arxiv.org/abs/2612.07080), BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies
+  **Task · Manipulation**
+
+- [arXiv 2026.12.04](https://arxiv.org/abs/2612.07435), AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction, [website](https://agenthoi.github.io/)
+  **Task · Loco-Manipulation**
 
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.06259), Language to Co-Design (L2D): Towards Self Evolving Robots, [website](https://an-axolotl.github.io/Language-Co-Design/), [GitHub](https://github.com/An-Axolotl/Language-Co-Design)
   **Task · Locomotion & Navigation + Manipulation**
