@@ -33,6 +33,9 @@ S1 is the policy or skill that turns a goal into robot motion. Each paper appear
 
 The agent issues robot commands or generates the control program that executes them.
 
+- [arXiv 2026.12.07](https://arxiv.org/abs/2612.11024), R²SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents
+  **Task · Manipulation**
+
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.04919), Post-Grasp Retrieval in Cluttered Scenes via Zero-Shot VLM-guided Spatial Reasoning and Active Perception, [GitHub](https://github.com/HFTshoon/post-grasp-retrieval)
   **Task · Manipulation**
 
@@ -1050,6 +1053,15 @@ The agent selects, sequences or supervises existing skills or policies. The exec
 
 The agent builds or improves a separate robot policy or reusable skill through data collection, feedback, program revision or training.
 
+- [arXiv 2026.12.07](https://arxiv.org/abs/2612.10702), EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation
+  **Task · Loco-Manipulation**
+
+- [arXiv 2026.12.07](https://arxiv.org/abs/2612.10606), AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases
+  **Task · Manipulation**
+
+- [arXiv 2026.12.05](https://arxiv.org/abs/2612.08837), RoboEden: Learning Reusable Robot Skills from Scene Observations through Self-Tasked Practice
+  **Task · Manipulation**
+
 - [arXiv 2026.12.04](https://arxiv.org/abs/2612.06980), AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments
   **Task · Loco-Manipulation**
 
@@ -1057,6 +1069,9 @@ The agent builds or improves a separate robot policy or reusable skill through d
   **Task · Manipulation**
 
 - [arXiv 2026.12.04](https://arxiv.org/abs/2612.07435), AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction, [website](https://agenthoi.github.io/)
+  **Task · Loco-Manipulation**
+
+- [arXiv 2026.12.04](https://arxiv.org/abs/2612.08389), BeyondContact: Function-Aware Retargeting of Human-Object Interactions to Humanoids and New Objects, [website](https://daydreamer-f.github.io/BeyondContact/)
   **Task · Loco-Manipulation**
 
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.06259), Language to Co-Design (L2D): Towards Self Evolving Robots, [website](https://an-axolotl.github.io/Language-Co-Design/), [GitHub](https://github.com/An-Axolotl/Language-Co-Design)
@@ -1077,7 +1092,7 @@ The agent builds or improves a separate robot policy or reusable skill through d
 - 🌟[arXiv 2026.12.02](https://arxiv.org/abs/2612.03411), USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation, [GitHub](https://github.com/NVlabs/USDCraft)
   **Task · Manipulation**
 
-- [Project release 2026.12.02](https://cleo.blog/), Cléo: From Robot-Use To Robot-Dev Agents, [X · Wenli Xiao’s simulation/data/policy development loop and real-time deployment](https://x.com/_wenlixiao/status/2127845916606660813) (573 likes · 102,488 views · Dec 6, 2026)
+- [Project release 2026.12.02](https://cleo.blog/), Cléo: From Robot-Use To Robot-Dev Agents, [X · Wenli Xiao’s simulation/data/policy development loop and real-time deployment](https://x.com/_wenlixiao/status/2127845916606660813) (606 likes · 113,685 views · Dec 9, 2026)
   **Task · Manipulation + Interaction & Collaboration**
 - 🌟[arXiv 2026.12.01](https://arxiv.org/abs/2612.01893), KnowinAgent-for-RoboDojo Technical Report, [website](https://robo-harness.github.io/KnowinAgent-for-RoboDojo/), [GitHub](https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo)
   **Task · Manipulation**
@@ -1468,6 +1483,12 @@ The agent builds or improves a separate robot policy or reusable skill through d
 
 The model that reasons about the task is trained to produce robot actions or executable action programs.
 
+- [arXiv 2026.12.07](https://arxiv.org/abs/2612.10940), OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination
+  **Task · Loco-Manipulation**
+
+- 🌟[arXiv 2026.12.07](https://arxiv.org/abs/2612.10741), WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention, [website](https://yuewangwe.github.io/WE-Dream/), [GitHub](https://github.com/YueWangWE/WE-Dream)
+  **Task · Loco-Manipulation**
+
 - 🌟[Project release 2026.12.04](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf), FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning, [website](https://xiyuanyang45.github.io/FlashRobo/), [GitHub](https://github.com/xiyuanyang45/FlashRobo), [X](https://x.com/LingjieChen127/status/2128991236186910849) — author release: near-real-time reasoning policy; 328 likes, 54,832 views (checked 2026.12.06)
   **Task · Manipulation**
 
@@ -1683,6 +1704,9 @@ The model that reasons about the task is trained to produce robot actions or exe
 ## Related evaluations and resources
 
 These works evaluate capabilities across architectures or study components such as perception, simulators, robot design and safety.
+
+- [arXiv 2026.12.07](https://arxiv.org/abs/2612.11498), Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World, [website](https://humanoidworld.github.io/)
+  **Evaluation**
 
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.05648), Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement
   **Evaluation**
