@@ -33,6 +33,15 @@ S1 is the policy or skill that turns a goal into robot motion. Each paper appear
 
 The agent issues robot commands or generates the control program that executes them.
 
+- [arXiv 2026.12.08](https://arxiv.org/abs/2612.13580), FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling
+  **Task · Manipulation**
+
+- [arXiv 2026.12.08](https://arxiv.org/abs/2612.13193), Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents, [website](https://robota-ai.github.io/robota-rsi/), [GitHub](https://github.com/robota-ai/robota-rsi)
+  **Task · Manipulation**
+
+- 🌟[arXiv 2026.12.08](https://arxiv.org/abs/2612.12448), Kinex: One Self-Improving Agent for Every Robot, [website](https://kinex-agent.org/), [GitHub](https://github.com/stacx-lab/kinex)
+  **Task · Manipulation**
+
 - [arXiv 2026.12.07](https://arxiv.org/abs/2612.11024), R²SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents
   **Task · Manipulation**
 
@@ -290,6 +299,12 @@ The agent issues robot commands or generates the control program that executes t
 ## Agent Controls Policies
 
 The agent selects, sequences or supervises existing skills or policies. The executor translates each subgoal into motion.
+
+- [arXiv 2026.12.08](https://arxiv.org/abs/2612.13192), GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling
+  **Task · Manipulation**
+
+- [arXiv 2026.12.08](https://arxiv.org/abs/2612.12919), PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies
+  **Task · Manipulation**
 
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.06597), Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution
   **Task · Manipulation + Locomotion & Navigation**
@@ -1053,6 +1068,12 @@ The agent selects, sequences or supervises existing skills or policies. The exec
 
 The agent builds or improves a separate robot policy or reusable skill through data collection, feedback, program revision or training.
 
+- [arXiv 2026.12.08](https://arxiv.org/abs/2612.13474), CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation
+  **Task · Manipulation**
+
+- [arXiv 2026.12.08](https://arxiv.org/abs/2612.12289), AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing, [website](https://agentmimic.github.io/)
+  **Task · Loco-Manipulation**
+
 - [arXiv 2026.12.07](https://arxiv.org/abs/2612.10702), EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation
   **Task · Loco-Manipulation**
 
@@ -1092,7 +1113,7 @@ The agent builds or improves a separate robot policy or reusable skill through d
 - 🌟[arXiv 2026.12.02](https://arxiv.org/abs/2612.03411), USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation, [GitHub](https://github.com/NVlabs/USDCraft)
   **Task · Manipulation**
 
-- [Project release 2026.12.02](https://cleo.blog/), Cléo: From Robot-Use To Robot-Dev Agents, [X · Wenli Xiao’s simulation/data/policy development loop and real-time deployment](https://x.com/_wenlixiao/status/2127845916606660813) (606 likes · 113,685 views · Dec 9, 2026)
+- [Project release 2026.12.02](https://cleo.blog/), Cléo: From Robot-Use To Robot-Dev Agents, [X · Wenli Xiao’s simulation/data/policy development loop and real-time deployment](https://x.com/_wenlixiao/status/2127845916606660813) (607 likes · 114,403 views · Dec 9, 2026)
   **Task · Manipulation + Interaction & Collaboration**
 - 🌟[arXiv 2026.12.01](https://arxiv.org/abs/2612.01893), KnowinAgent-for-RoboDojo Technical Report, [website](https://robo-harness.github.io/KnowinAgent-for-RoboDojo/), [GitHub](https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo)
   **Task · Manipulation**
@@ -1498,7 +1519,7 @@ The model that reasons about the task is trained to produce robot actions or exe
 - 🌟[arXiv 2026.12.03](https://arxiv.org/abs/2612.05733), Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models, [GitHub](https://github.com/adaptive-vla-reasoning/adaptive-vla-reasoning)
   **Task · Manipulation**
 
-- [arXiv 2026.12.03](https://arxiv.org/abs/2612.06021), Fast-RUA: Post-Training a Real-Time Robot-Use Agent, [GitHub](https://github.com/roboterax/Fast-RUA)
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.06021), Fast-RUA: Post-Training a Real-Time Robot-Use Agent, [GitHub](https://github.com/roboterax/Fast-RUA), [X · author: real-time post-trained robot-use agent](https://x.com/Yanjiang_Guo/status/2130481510776197373) (88 likes · 4,960 views · Dec 9, 2026)
   **Task · Manipulation**
 
 - 🌟[arXiv 2026.12.03](https://arxiv.org/abs/2612.06090), SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning, [GitHub](https://github.com/Sage-PhysicalAI/SageVLA-A-series)
@@ -1706,6 +1727,12 @@ The model that reasons about the task is trained to produce robot actions or exe
 These works evaluate capabilities across architectures or study components such as perception, simulators, robot design and safety.
 
 - [arXiv 2026.12.07](https://arxiv.org/abs/2612.11498), Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World, [website](https://humanoidworld.github.io/)
+  **Evaluation**
+
+- [arXiv 2026.12.07](https://arxiv.org/abs/2612.12064), RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies, [website](https://robo-commons.github.io/)
+  **Evaluation**
+
+- [arXiv 2026.12.07](https://arxiv.org/abs/2612.11989), HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks
   **Evaluation**
 
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.05648), Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement
