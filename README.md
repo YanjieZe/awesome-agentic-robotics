@@ -1144,7 +1144,7 @@ The agent builds or improves a separate robot policy or reusable skill through d
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.40568), LabApprentice: Towards Harness-Level Recursive Self-Improvement for Wetlab Robotics
   **Task · Manipulation**
 
-- 🌟[arXiv 2026.11.30](https://arxiv.org/abs/2611.41502), SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning, [website](https://simscale-agentic.github.io/), [GitHub](https://github.com/ARISE-Initiative/simscale), [X](https://x.com/RogerDai1217/status/2128165123982344701) — author release: agentic simulation data scaling; 571 likes, 65,453 views (checked 2026.12.06)
+- 🌟[arXiv 2026.11.30](https://arxiv.org/abs/2611.41502), SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning, [website](https://simscale-agentic.github.io/), [GitHub](https://github.com/ARISE-Initiative/simscale), [X](https://x.com/RogerDai1217/status/2128165123982344701) — author release: agentic simulation data scaling; 579 likes, 67,677 views (checked 2026.12.10)
   **Task · Manipulation**
 
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41846), Harness²: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation
