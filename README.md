@@ -33,10 +33,22 @@ S1 is the policy or skill that turns a goal into robot motion. Each paper appear
 
 The agent issues robot commands or generates the control program that executes them.
 
+- [arXiv 2026.12.09](https://arxiv.org/abs/2612.14929), SpecRUA: Speculative Robot-Use Agents, [GitHub](https://github.com/LAMDA-effML/SpecRUA)
+  **Task · Manipulation**
+
+- [arXiv 2026.12.09](https://arxiv.org/abs/2612.14496), PRUDENT-Nav: A Deliberative Harness for Reliable Lifelong Embodied Navigation, [GitHub](https://github.com/hbbOooO/PRUDENT-Nav)
+  **Task · Locomotion & Navigation**
+
+- [arXiv 2026.12.09](https://arxiv.org/abs/2612.14378), Dataset as Policy: Generalizing Dexterity through Agentic Composition, [website](https://jingliangli.com/DaP/), [GitHub](https://github.com/Lorenzo-0-0/DaP)
+  **Task · Manipulation**
+
+- 🌟[arXiv 2026.12.09](https://arxiv.org/abs/2612.14377), MobileRUA: An Agent Framework for Household Mobile Manipulation, [website](https://kaname-madoka18.github.io/mobilerua-page/), [GitHub](https://github.com/kaname-madoka18/MobileRUA)
+  **Task · Loco-Manipulation**
+
 - [arXiv 2026.12.08](https://arxiv.org/abs/2612.13580), FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling
   **Task · Manipulation**
 
-- [arXiv 2026.12.08](https://arxiv.org/abs/2612.13193), Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents, [website](https://robota-ai.github.io/robota-rsi/), [GitHub](https://github.com/robota-ai/robota-rsi)
+- [arXiv 2026.12.08](https://arxiv.org/abs/2612.13193), Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents, [website](https://robota-ai.github.io/robota-rsi/), [GitHub](https://github.com/robota-ai/robota-rsi), [X · author: feedback-driven harness rewriting and transfer](https://x.com/yunongliu1/status/2130680115957047485) (167 likes · 9,772 views · Dec 10, 2026)
   **Task · Manipulation**
 
 - 🌟[arXiv 2026.12.08](https://arxiv.org/abs/2612.12448), Kinex: One Self-Improving Agent for Every Robot, [website](https://kinex-agent.org/), [GitHub](https://github.com/stacx-lab/kinex)
@@ -1068,6 +1080,12 @@ The agent selects, sequences or supervises existing skills or policies. The exec
 
 The agent builds or improves a separate robot policy or reusable skill through data collection, feedback, program revision or training.
 
+- [arXiv 2026.12.09](https://arxiv.org/abs/2612.14682), Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners
+  **Task · Manipulation**
+
+- [arXiv 2026.12.09](https://arxiv.org/abs/2612.14417), Large Language Models Can Edit Robot Policies in Weight Space
+  **Task · Locomotion & Navigation**
+
 - [arXiv 2026.12.08](https://arxiv.org/abs/2612.13474), CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation
   **Task · Manipulation**
 
@@ -1504,6 +1522,9 @@ The agent builds or improves a separate robot policy or reusable skill through d
 
 The model that reasons about the task is trained to produce robot actions or executable action programs.
 
+- [arXiv 2026.12.09](https://arxiv.org/abs/2612.15470), Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use, [GitHub](https://github.com/manifoldai-research/phycoder)
+  **Task · Manipulation**
+
 - [arXiv 2026.12.07](https://arxiv.org/abs/2612.10940), OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination
   **Task · Loco-Manipulation**
 
@@ -1528,7 +1549,7 @@ The model that reasons about the task is trained to produce robot actions or exe
 - [arXiv 2026.12.02](https://arxiv.org/abs/2612.03209), AUC-CoT: Action-Uncertainty-Conditioned Chain-of-Thought Reasoning for Vision-Language-Action Models
   **Task · Manipulation**
 
-- [arXiv 2026.12.02](https://arxiv.org/abs/2612.03534), LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning, [website](https://jwbkim.github.io/longcontextvla/), [GitHub](https://github.com/jwbkim/longcontextvla-code), [X · Ji Woong Kim’s cached visual memory and parallel reasoning/action decoding](https://x.com/jwbkim/status/2127572315449983050) (234 likes · 16,587 views · Dec 3, 2026)
+- [arXiv 2026.12.02](https://arxiv.org/abs/2612.03534), LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning, [website](https://jwbkim.github.io/longcontextvla/), [GitHub](https://github.com/jwbkim/longcontextvla-code), [X · Ji Woong Kim’s cached visual memory and parallel reasoning/action decoding](https://x.com/jwbkim/status/2127572315449983050) (239 likes · 17,716 views · Dec 10, 2026)
   **Task · Manipulation**
 
 - [arXiv 2026.12.02](https://arxiv.org/abs/2612.04358), SomaWAM: Learning How the Body Meets the World, [website](https://wang-yinxi.github.io/SomaWAM/)
@@ -1725,6 +1746,12 @@ The model that reasons about the task is trained to produce robot actions or exe
 ## Related evaluations and resources
 
 These works evaluate capabilities across architectures or study components such as perception, simulators, robot design and safety.
+
+- [arXiv 2026.12.09](https://arxiv.org/abs/2612.15479), RobotArena∞ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring, [website](https://robotarena360.github.io/)
+  **Evaluation**
+
+- 🌟[arXiv 2026.12.09](https://arxiv.org/abs/2612.15352), Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work, [website](http://www.robot-daily-exam.com), [GitHub](https://github.com/tapeo-ai/robot-daily-exam)
+  **Evaluation**
 
 - [arXiv 2026.12.07](https://arxiv.org/abs/2612.11498), Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World, [website](https://humanoidworld.github.io/)
   **Evaluation**
@@ -1972,7 +1999,7 @@ These works evaluate capabilities across architectures or study components such 
   **Task · Interaction & Collaboration**
 - [arXiv 2026.10.15](https://arxiv.org/abs/2610.22736), Spatial Memory by Agents, for Agents, [GitHub](https://github.com/BA-FA-3344/BA-FA-3344.github.io)
   **Evaluation**
-- [arXiv 2026.10.15](https://arxiv.org/abs/2610.22471), Has GPT-6-Astra Achieved Embodied Intelligence?, [GitHub](https://github.com/OpenSenseNova/SenseNova-RoboRSI), [X · SenseTime’s RoboRSI-27B real-arm release and VLA/code switching](https://x.com/SenseTime_AI/status/2125586674830959069) (401 likes · 613,043 views · Dec 1, 2026)
+- [arXiv 2026.10.15](https://arxiv.org/abs/2610.22471), Has GPT-6-Astra Achieved Embodied Intelligence?, [GitHub](https://github.com/OpenSenseNova/SenseNova-RoboRSI)
   **Evaluation**
 - [arXiv 2026.10.14](https://arxiv.org/abs/2610.20442), Towards Agentic Robots: Model, Data, Environment, and Harness, [GitHub](https://github.com/chonghanqin/Awesome-Agentic-Robots)
   **Survey scope**
