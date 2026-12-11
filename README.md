@@ -33,6 +33,9 @@ S1 is the policy or skill that turns a goal into robot motion. Each paper appear
 
 The agent issues robot commands or generates the control program that executes them.
 
+- 🌟[arXiv 2026.12.10](https://arxiv.org/abs/2612.16642), LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints, [website](https://loopmaster.ai/loopros/?lang=en), [GitHub](https://github.com/Boxjod/LoopROS_Client)
+  **Task · Manipulation**
+
 - [arXiv 2026.12.09](https://arxiv.org/abs/2612.14929), SpecRUA: Speculative Robot-Use Agents, [GitHub](https://github.com/LAMDA-effML/SpecRUA)
   **Task · Manipulation**
 
@@ -311,6 +314,12 @@ The agent issues robot commands or generates the control program that executes t
 ## Agent Controls Policies
 
 The agent selects, sequences or supervises existing skills or policies. The executor translates each subgoal into motion.
+
+- [arXiv 2026.12.10](https://arxiv.org/abs/2612.16866), REVEAL: Agentic In-Hand Manipulation for Visual Exploration, [website](https://reveal-inhand.github.io/)
+  **Task · Manipulation**
+
+- [arXiv 2026.12.10](https://arxiv.org/abs/2612.16041), BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy
+  **Task · Loco-Manipulation**
 
 - [arXiv 2026.12.08](https://arxiv.org/abs/2612.13192), GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling
   **Task · Manipulation**
@@ -1080,6 +1089,12 @@ The agent selects, sequences or supervises existing skills or policies. The exec
 
 The agent builds or improves a separate robot policy or reusable skill through data collection, feedback, program revision or training.
 
+- 🌟[arXiv 2026.12.10](https://arxiv.org/abs/2612.16912), CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies, [website](https://123qwedsa123.github.io/CodeScaff/), [GitHub](https://github.com/123qwedsa123/CodeScaff)
+  **Task · Loco-Manipulation**
+
+- [arXiv 2026.12.10](https://arxiv.org/abs/2612.16706), Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning
+  **Task · Manipulation**
+
 - [arXiv 2026.12.09](https://arxiv.org/abs/2612.14682), Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners
   **Task · Manipulation**
 
@@ -1131,7 +1146,7 @@ The agent builds or improves a separate robot policy or reusable skill through d
 - 🌟[arXiv 2026.12.02](https://arxiv.org/abs/2612.03411), USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation, [GitHub](https://github.com/NVlabs/USDCraft)
   **Task · Manipulation**
 
-- [Project release 2026.12.02](https://cleo.blog/), Cléo: From Robot-Use To Robot-Dev Agents, [X · Wenli Xiao’s simulation/data/policy development loop and real-time deployment](https://x.com/_wenlixiao/status/2127845916606660813) (607 likes · 114,403 views · Dec 9, 2026)
+- [Project release 2026.12.02](https://cleo.blog/), Cléo: From Robot-Use To Robot-Dev Agents, [X · Wenli Xiao’s simulation/data/policy development loop and real-time deployment](https://x.com/_wenlixiao/status/2127845916606660813) (610 likes · 115,504 views · Dec 11, 2026)
   **Task · Manipulation + Interaction & Collaboration**
 - 🌟[arXiv 2026.12.01](https://arxiv.org/abs/2612.01893), KnowinAgent-for-RoboDojo Technical Report, [website](https://robo-harness.github.io/KnowinAgent-for-RoboDojo/), [GitHub](https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo)
   **Task · Manipulation**
@@ -1521,6 +1536,12 @@ The agent builds or improves a separate robot policy or reusable skill through d
 ## Agent Learns to Be Robot
 
 The model that reasons about the task is trained to produce robot actions or executable action programs.
+
+- [arXiv 2026.12.10](https://arxiv.org/abs/2612.17172), PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent, [website](https://dagroup-pku.github.io/PyRUA-Lean/coder/), [GitHub](https://github.com/DAGroup-PKU/PyRUA-Lean)
+  **Task · Manipulation**
+
+- [arXiv 2026.12.10](https://arxiv.org/abs/2612.16356), Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent
+  **Task · Manipulation**
 
 - [arXiv 2026.12.09](https://arxiv.org/abs/2612.15470), Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use, [GitHub](https://github.com/manifoldai-research/phycoder)
   **Task · Manipulation**
