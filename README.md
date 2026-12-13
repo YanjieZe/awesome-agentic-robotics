@@ -4,17 +4,22 @@ A reading list on how robots plan, act and improve through interaction. arXiv da
 
 ## Trends in the collection
 
-[GitHub star rankings by method and task](STAR-RANKINGS.md)
+[Browse papers](#browse-by-method-and-task) · [GitHub star rankings by method and task](STAR-RANKINGS.md)
 
-![Paper counts and shares by primary method](assets/method-share.svg)
+![Monthly publication counts and three-month trailing average. The current month is partial and excluded from the average.](assets/monthly.svg)
 
-![Counts and shares of task tags across the full paper list](assets/task-share.svg)
+![All-time paper counts and shares by primary method, with monthly share trends](assets/method-share.svg)
 
-![Monthly publication counts over the last twelve months; the current month is partial](assets/monthly.svg)
+![All-time counts and shares of task tags, with monthly share trends](assets/task-share.svg)
 
-![Most frequent title terms across three consecutive three-month periods](assets/title-terms.svg)
+<details>
+<summary>Compare recurring title terms across three periods</summary>
 
-Each dated entry counts once by its primary link, including workshop papers and project releases. A paper added during a backfill appears in its original publication month. Term percentages use all titles in each period as the denominator.
+![Share of titles mentioning each term in three consecutive three-month periods](assets/title-terms.svg)
+
+</details>
+
+Each dated entry counts once by its primary link, including workshop papers and project releases. Backfilled papers appear in their original publication month. Monthly shares cover the last 12 complete months.
 
 ## Browse by method and task
 
