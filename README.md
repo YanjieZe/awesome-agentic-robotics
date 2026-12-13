@@ -33,6 +33,9 @@ S1 is the policy or skill that turns a goal into robot motion. Each paper appear
 
 The agent issues robot commands or generates the control program that executes them.
 
+- [arXiv 2026.12.10](https://arxiv.org/abs/2612.16436), ReasonGrasp: Grounded Vision-Language Reasoning for Constraint-Aware and Multi-Stage Task-Oriented Grasping
+  **Task · Manipulation**
+
 - 🌟[arXiv 2026.12.10](https://arxiv.org/abs/2612.16642), LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints, [website](https://loopmaster.ai/loopros/?lang=en), [GitHub](https://github.com/Boxjod/LoopROS_Client)
   **Task · Manipulation**
 
@@ -51,7 +54,7 @@ The agent issues robot commands or generates the control program that executes t
 - [arXiv 2026.12.08](https://arxiv.org/abs/2612.13580), FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling
   **Task · Manipulation**
 
-- [arXiv 2026.12.08](https://arxiv.org/abs/2612.13193), Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents, [website](https://robota-ai.github.io/robota-rsi/), [GitHub](https://github.com/robota-ai/robota-rsi), [X · author: feedback-driven harness rewriting and transfer](https://x.com/yunongliu1/status/2130680115957047485) (167 likes · 9,772 views · Dec 10, 2026)
+- [arXiv 2026.12.08](https://arxiv.org/abs/2612.13193), Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents, [website](https://robota-ai.github.io/robota-rsi/), [GitHub](https://github.com/robota-ai/robota-rsi), [X · author: feedback-driven harness rewriting and transfer](https://x.com/yunongliu1/status/2130680115957047485) (203 likes · 14,398 views · Dec 13, 2026)
   **Task · Manipulation**
 
 - 🌟[arXiv 2026.12.08](https://arxiv.org/abs/2612.12448), Kinex: One Self-Improving Agent for Every Robot, [website](https://kinex-agent.org/), [GitHub](https://github.com/stacx-lab/kinex)
@@ -315,6 +318,12 @@ The agent issues robot commands or generates the control program that executes t
 
 The agent selects, sequences or supervises existing skills or policies. The executor translates each subgoal into motion.
 
+- 🌟[arXiv 2026.12.10](https://arxiv.org/abs/2612.16773), CogScheduler: Agentic LLM-in-the-Loop Multi-UAV Scheduling for Critical Infrastructure Protection in Wildfires, IEEE T-ASE, [website](https://zhicongsun.github.io/cogscheduler), [GitHub](https://github.com/zhicongsun/CogScheduler)
+  **Task · Locomotion & Navigation**
+
+- [arXiv 2026.12.10](https://arxiv.org/abs/2612.16809), FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources
+  **Task · Locomotion & Navigation + Interaction & Collaboration**
+
 - [arXiv 2026.12.10](https://arxiv.org/abs/2612.16866), REVEAL: Agentic In-Hand Manipulation for Visual Exploration, [website](https://reveal-inhand.github.io/)
   **Task · Manipulation**
 
@@ -326,6 +335,9 @@ The agent selects, sequences or supervises existing skills or policies. The exec
 
 - [arXiv 2026.12.08](https://arxiv.org/abs/2612.12919), PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies
   **Task · Manipulation**
+
+- [arXiv 2026.12.06](https://arxiv.org/abs/2612.09664), SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control, [website](https://chongyang-99.github.io/SparseToBody/)
+  **Task · Loco-Manipulation + Interaction & Collaboration**
 
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.06597), Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution
   **Task · Manipulation + Locomotion & Navigation**
@@ -1088,6 +1100,12 @@ The agent selects, sequences or supervises existing skills or policies. The exec
 ## Agent Trains Robot
 
 The agent builds or improves a separate robot policy or reusable skill through data collection, feedback, program revision or training.
+
+- [arXiv 2026.12.10](https://arxiv.org/abs/2612.17072), From My Robot to Yours: Turning Local Experience into Transferable Robot Skills, [website](https://robot-opensauce.github.io), [GitHub](https://github.com/robot-opensauce/robot-opensauce.github.io)
+  **Task · Manipulation**
+
+- [arXiv 2026.12.10](https://arxiv.org/abs/2612.17324), PhysHow: Grounding Procedural Knowledge into Physical Experience, [website](https://physhow.github.io), [GitHub](https://github.com/PhysHow/physhow.github.io)
+  **Task · Manipulation**
 
 - 🌟[arXiv 2026.12.10](https://arxiv.org/abs/2612.16912), CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies, [website](https://123qwedsa123.github.io/CodeScaff/), [GitHub](https://github.com/123qwedsa123/CodeScaff)
   **Task · Loco-Manipulation**
