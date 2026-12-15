@@ -12,7 +12,7 @@ Project repositories may contain code, data, or the authors’ project page. The
 
 | Rank | Method | Total stars | Repositories | Median stars | Paper coverage |
 | ---: | --- | ---: | ---: | ---: | ---: |
-| 1 | [Agent Controls Policies](#agent-controls-policies) | 10,238 | 168 | 3 | 168/403 |
+| 1 | [Agent Controls Policies](#agent-controls-policies) | 10,237 | 168 | 3 | 168/403 |
 | 2 | [Agent Learns to Be Robot](#agent-learns-to-be-robot) | 8,384 | 64 | 13.5 | 64/115 |
 | 3 | [Agent Uses Robot](#agent-uses-robot) | 7,689 | 80 | 9 | 80/156 |
 | 4 | [Agent Trains Robot](#agent-trains-robot) | 7,132 | 121 | 3 | 122/245 |
@@ -21,7 +21,7 @@ Project repositories may contain code, data, or the authors’ project page. The
 
 | Rank | Task | Total stars | Repositories | Median stars | Paper coverage |
 | ---: | --- | ---: | ---: | ---: | ---: |
-| 1 | [Manipulation](#manipulation) | 27,094 | 273 | 9 | 276/526 |
+| 1 | [Manipulation](#manipulation) | 27,093 | 273 | 9 | 276/526 |
 | 2 | [Locomotion & Navigation](#locomotion--navigation) | 2,806 | 84 | 3 | 84/199 |
 | 3 | [Loco-Manipulation](#loco-manipulation) | 1,546 | 42 | 7 | 42/83 |
 | 4 | [Interaction & Collaboration](#interaction--collaboration) | 541 | 46 | 1.5 | 46/123 |
@@ -121,7 +121,7 @@ Project repositories may contain code, data, or the authors’ project page. The
 
 | Rank | Repository | Stars | Paper |
 | ---: | --- | ---: | --- |
-| 1 | [PhyAgentOS/PhyAgentOS-core](https://github.com/PhyAgentOS/PhyAgentOS-core) | 3,011 | [PhyAgentOS: A Self-Evolving Operating System for Embodied Agents with Decoupled Cognitive Planning and Physical Execution](https://arxiv.org/abs/2607.16636) |
+| 1 | [PhyAgentOS/PhyAgentOS-core](https://github.com/PhyAgentOS/PhyAgentOS-core) | 3,010 | [PhyAgentOS: A Self-Evolving Operating System for Embodied Agents with Decoupled Cognitive Planning and Physical Execution](https://arxiv.org/abs/2607.16636) |
 | 2 | [RLinf/RPent](https://github.com/RLinf/RPent) | 1,920 | [Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents](https://arxiv.org/abs/2607.08448) |
 | 3 | [HorizonRobotics/HoloAgent](https://github.com/HorizonRobotics/HoloAgent) | 441 | [HoloAgent-0: A Unified Embodied Agent Framework with 3D Spatial Memory](https://arxiv.org/abs/2606.23565) |
 | 4 | [zju3dv/SuperNav](https://github.com/zju3dv/SuperNav) | 314 | [SuperNav: An Agentic Navigation System for Any Task in Any Scene](https://arxiv.org/abs/2610.12126) |
@@ -497,7 +497,7 @@ Project repositories may contain code, data, or the authors’ project page. The
 
 | Rank | Repository | Stars | Paper |
 | ---: | --- | ---: | --- |
-| 1 | [PhyAgentOS/PhyAgentOS-core](https://github.com/PhyAgentOS/PhyAgentOS-core) | 3,011 | [PhyAgentOS: A Self-Evolving Operating System for Embodied Agents with Decoupled Cognitive Planning and Physical Execution](https://arxiv.org/abs/2607.16636) |
+| 1 | [PhyAgentOS/PhyAgentOS-core](https://github.com/PhyAgentOS/PhyAgentOS-core) | 3,010 | [PhyAgentOS: A Self-Evolving Operating System for Embodied Agents with Decoupled Cognitive Planning and Physical Execution](https://arxiv.org/abs/2607.16636) |
 | 2 | [RLinf/RPent](https://github.com/RLinf/RPent) | 1,920 | [Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents](https://arxiv.org/abs/2607.08448)<br>[Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://arxiv.org/abs/2612.18627) |
 | 3 | [mit-han-lab/pear](https://github.com/mit-han-lab/pear) | 1,365 | [Training Reasoning Models in Simulation to Natively Use Real Robots](https://arxiv.org/abs/2611.18562) |
 | 4 | [air-embodied-brain/Zetta-Embodiment](https://github.com/air-embodied-brain/Zetta-Embodiment) | 1,345 | [Zetta ζ: An Efficient Closed-Loop Embodied Harness for Self-Evolving Physical Intelligence](https://arxiv.org/abs/2608.16590) |
