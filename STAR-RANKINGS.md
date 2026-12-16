@@ -13,7 +13,7 @@ Project repositories may contain code, data, or the authors’ project page. The
 | Rank | Method | Total stars | Repositories | Median stars | Paper coverage |
 | ---: | --- | ---: | ---: | ---: | ---: |
 | 1 | [Agent Controls Policies](#agent-controls-policies) | 10,235 | 168 | 3 | 168/408 |
-| 2 | [Agent Learns to Be Robot](#agent-learns-to-be-robot) | 8,507 | 64 | 14 | 64/116 |
+| 2 | [Agent Learns to Be Robot](#agent-learns-to-be-robot) | 8,508 | 64 | 14 | 64/116 |
 | 3 | [Agent Uses Robot](#agent-uses-robot) | 7,770 | 81 | 9 | 81/159 |
 | 4 | [Agent Trains Robot](#agent-trains-robot) | 7,188 | 123 | 3 | 124/250 |
 
@@ -21,7 +21,7 @@ Project repositories may contain code, data, or the authors’ project page. The
 
 | Rank | Task | Total stars | Repositories | Median stars | Paper coverage |
 | ---: | --- | ---: | ---: | ---: | ---: |
-| 1 | [Manipulation](#manipulation) | 27,277 | 276 | 9 | 279/536 |
+| 1 | [Manipulation](#manipulation) | 27,278 | 276 | 9 | 279/536 |
 | 2 | [Locomotion & Navigation](#locomotion--navigation) | 2,823 | 84 | 3 | 84/199 |
 | 3 | [Loco-Manipulation](#loco-manipulation) | 1,568 | 42 | 8.5 | 42/86 |
 | 4 | [Interaction & Collaboration](#interaction--collaboration) | 540 | 46 | 1.5 | 46/125 |
@@ -430,7 +430,7 @@ Project repositories may contain code, data, or the authors’ project page. The
 | 1 | [RLinf/RPent](https://github.com/RLinf/RPent) | 1,938 | [Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://arxiv.org/abs/2612.18627) |
 | 2 | [mit-han-lab/pear](https://github.com/mit-han-lab/pear) | 1,388 | [Training Reasoning Models in Simulation to Natively Use Real Robots](https://arxiv.org/abs/2611.18562) |
 | 3 | [allenai/molmoact2](https://github.com/allenai/molmoact2) | 846 | [MolmoAct2: Action Reasoning Models for Real-world Deployment](https://arxiv.org/abs/2605.02881) |
-| 4 | [roboterax/Fast-RUA](https://github.com/roboterax/Fast-RUA) | 762 | [Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/abs/2612.06021) |
+| 4 | [roboterax/Fast-RUA](https://github.com/roboterax/Fast-RUA) | 763 | [Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/abs/2612.06021) |
 | 5 | [Sage-PhysicalAI/SageVLA-A-series](https://github.com/Sage-PhysicalAI/SageVLA-A-series) | 594 | [SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning](https://arxiv.org/abs/2612.06090) |
 | 6 | [TeleHuman/PRTS](https://github.com/TeleHuman/PRTS) | 580 | [PRTS: A Primitive Reasoning and Tasking System via Contrastive Representations](https://arxiv.org/abs/2604.27472) |
 | 7 | [DAGroup-PKU/PyRUA-Lean](https://github.com/DAGroup-PKU/PyRUA-Lean) | 489 | [PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172) |
@@ -509,7 +509,7 @@ Project repositories may contain code, data, or the authors’ project page. The
 | 7 | [capgym/cap-x](https://github.com/capgym/cap-x) | 980 | [CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation](https://arxiv.org/abs/2603.22435) |
 | 8 | [allenai/molmoact2](https://github.com/allenai/molmoact2) | 846 | [MolmoAct2: Action Reasoning Models for Real-world Deployment](https://arxiv.org/abs/2605.02881) |
 | 9 | [jushengzhang/robot-weight-debugging](https://github.com/jushengzhang/robot-weight-debugging) | 790 | [Can LLMs Debug Robots by Editing Their Weights?](https://arxiv.org/abs/2611.09376) |
-| 10 | [roboterax/Fast-RUA](https://github.com/roboterax/Fast-RUA) | 762 | [Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/abs/2612.06021) |
+| 10 | [roboterax/Fast-RUA](https://github.com/roboterax/Fast-RUA) | 763 | [Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/abs/2612.06021) |
 | 11 | [Open-RUA/uni-robot-agent](https://github.com/Open-RUA/uni-robot-agent) | 720 | [Democratizing Robot-Use Agents: A Unified Harness with Open Models](https://arxiv.org/abs/2611.01560) |
 | 12 | [showlab/Show-Harness](https://github.com/showlab/Show-Harness) | 678 | [Show-Harness: Just a VLM Agent Can Play Robots](https://arxiv.org/abs/2609.10522) |
 | 13 | [Sage-PhysicalAI/SageVLA-A-series](https://github.com/Sage-PhysicalAI/SageVLA-A-series) | 594 | [SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning](https://arxiv.org/abs/2612.06090) |
