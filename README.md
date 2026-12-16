@@ -38,6 +38,15 @@ S1 is the policy or skill that turns a goal into robot motion. Each paper appear
 
 The agent issues robot commands or generates the control program that executes them.
 
+- [arXiv 2026.12.15](https://arxiv.org/abs/2612.23704), ReScope-H: Breakpoint-Driven Minimal-Disruption Plan Repair for Heterogeneous Multi-Robot Collaboration
+  **Task · Interaction & Collaboration**
+
+- [arXiv 2026.12.14](https://arxiv.org/abs/2612.22771), LinkAgent 1.0: Bridging Continuous Human-Robot Interaction and Long-Horizon Embodied Task Execution
+  **Task · Interaction & Collaboration + Loco-Manipulation**
+
+- 🌟[arXiv 2026.12.14](https://arxiv.org/abs/2612.22791), Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents, [GitHub](https://github.com/DataArcTech/Bayesian-RUA)
+  **Task · Manipulation**
+
 - [arXiv 2026.12.14](https://arxiv.org/abs/2612.21312), Is Action Repair Enough for Embodied Planning? Joint Grounding-Action Repair from Plan Evidence, AAAI 2027
   **Task · Manipulation + Locomotion & Navigation**
 
@@ -394,6 +403,21 @@ The agent issues robot commands or generates the control program that executes t
 ## Agent Controls Policies
 
 The agent selects, sequences or supervises existing skills or policies. The executor translates each subgoal into motion.
+
+- [arXiv 2026.12.15](https://arxiv.org/abs/2612.24612), CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly
+  **Task · Manipulation**
+
+- [arXiv 2026.12.14](https://arxiv.org/abs/2612.22178), Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System
+  **Task · Manipulation**
+
+- [arXiv 2026.12.14](https://arxiv.org/abs/2612.22199), Emerge-ICL: A Unified Interaction Context for Robot Use Agent System
+  **Task · Manipulation**
+
+- [arXiv 2026.12.14](https://arxiv.org/abs/2612.22832), Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities, [website](https://matcha-humanoid.github.io/), [X · author: composing trackers by task objectives](https://x.com/Xialin_He/status/2132924038192546265) (74 likes · 3,718 views · Dec 16, 2026)
+  **Task · Loco-Manipulation**
+
+- [arXiv 2026.12.14](https://arxiv.org/abs/2612.22959), AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots
+  **Task · Manipulation**
 
 - [arXiv 2026.12.13](https://arxiv.org/abs/2612.20742), "Subtask Is All You Need" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench
   **Task · Manipulation**
@@ -1248,6 +1272,21 @@ The agent selects, sequences or supervises existing skills or policies. The exec
 
 The agent builds or improves a separate robot policy or reusable skill through data collection, feedback, program revision or training.
 
+- [arXiv 2026.12.15](https://arxiv.org/abs/2612.23648), SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies
+  **Task · Manipulation**
+
+- [arXiv 2026.12.14](https://arxiv.org/abs/2612.23185), Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos, [website](https://swjthedad.github.io/hmh/)
+  **Task · Loco-Manipulation**
+
+- [arXiv 2026.12.14](https://arxiv.org/abs/2612.21809), Policy-Conditioned Agentic Teaching: LLMs as Teachers that Improve VLA Performance at the Competence Frontier
+  **Task · Manipulation**
+
+- 🌟[arXiv 2026.12.14](https://arxiv.org/abs/2612.22108), Auto-Insert: A Code-as-Policies Framework for Contact-Rich Manipulation, [GitHub](https://github.com/dexmal/Auto-Insert)
+  **Task · Manipulation**
+
+- [arXiv 2026.12.14](https://arxiv.org/abs/2612.23116), AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing, [website](http://agentic-design.github.io/), [GitHub](https://github.com/agentic-design/agentic-design.github.io)
+  **Task · Manipulation**
+
 - [arXiv 2026.12.14](https://arxiv.org/abs/2612.21586), AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming
   **Task · Manipulation**
 
@@ -1368,7 +1407,7 @@ The agent builds or improves a separate robot policy or reusable skill through d
 - [arXiv 2026.12.04](https://arxiv.org/abs/2612.07980), AOPSI: Assisted On-Policy Self-Improvement for World Action Models
   **Task · Manipulation**
 
-- [arXiv 2026.12.04](https://arxiv.org/abs/2612.07934), Cléo: From Robot-Use To Robot-Dev Agents, [Project release 2026.12.02](https://cleo.blog/), [X · Wenli Xiao’s simulation/data/policy development loop and real-time deployment](https://x.com/_wenlixiao/status/2127845916606660813) (610 likes · 115,504 views · Dec 11, 2026)
+- [arXiv 2026.12.04](https://arxiv.org/abs/2612.07934), Cléo: From Robot-Use To Robot-Dev Agents, [Project release 2026.12.02](https://cleo.blog/)
   **Task · Manipulation + Interaction & Collaboration**
 
 - 🌟[arXiv 2026.12.04](https://arxiv.org/abs/2612.06920), Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics, [website](https://by-crux.github.io/thinking-faster/), [GitHub](https://github.com/By-Crux/thinking-faster)
@@ -1799,6 +1838,9 @@ The agent builds or improves a separate robot policy or reusable skill through d
 
 The model that reasons about the task is trained to produce robot actions or executable action programs.
 
+- [arXiv 2026.12.14](https://arxiv.org/abs/2612.21840), Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents
+  **Task · Manipulation**
+
 - [arXiv 2026.12.14](https://arxiv.org/abs/2612.21448), Reasoning, Planning, Action: Physical-structured reasoning and dynamic planning for Articulated Object Manipulation Policy Learning
   **Task · Manipulation**
 
@@ -2057,6 +2099,9 @@ The model that reasons about the task is trained to produce robot actions or exe
 
 These works evaluate capabilities across architectures or study components such as perception, simulators, robot design and safety.
 
+- [arXiv 2026.12.14](https://arxiv.org/abs/2612.23203), CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities
+  **Evaluation**
+
 - [arXiv 2026.12.14](https://arxiv.org/abs/2612.21549), A Controlled Evaluation of Memory Architectures for Embodied Long-Horizon Planning
   **Evaluation**
 
@@ -2096,7 +2141,7 @@ These works evaluate capabilities across architectures or study components such 
 - 🌟[arXiv 2026.12.09](https://arxiv.org/abs/2612.15352), Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work, [website](http://www.robot-daily-exam.com), [GitHub](https://github.com/tapeo-ai/robot-daily-exam)
   **Evaluation**
 
-- [Science Robotics 2026.12.09](https://www.science.org/doi/10.1126/scirobotics.aej9312), Robot learning: From the decade of action to the decade of interaction, [X · author: steerable skills, persistent corrections and knowledge transfer](https://x.com/danfei_xu/status/2130845800959803787) (340 likes · 16,194 views · Dec 15, 2026)
+- [Science Robotics 2026.12.09](https://www.science.org/doi/10.1126/scirobotics.aej9312), Robot learning: From the decade of action to the decade of interaction, [X · author: steerable skills, persistent corrections and knowledge transfer](https://x.com/danfei_xu/status/2130845800959803787) (341 likes · 16,869 views · Dec 16, 2026)
   **Survey scope**
 
 - [arXiv 2026.12.09](https://arxiv.org/abs/2612.15228), RoboExam: A Shared-Task Benchmark for Robotic Components and Systems, [GitHub](https://github.com/roboexam/roboexam.github.io)
