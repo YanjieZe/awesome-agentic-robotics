@@ -404,6 +404,12 @@ The agent issues robot commands or generates the control program that executes t
 
 The agent selects, sequences or supervises existing skills or policies. The executor translates each subgoal into motion.
 
+- [arXiv 2026.12.15](https://arxiv.org/abs/2612.24820), Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention
+  **Task · Manipulation**
+
+- [arXiv 2026.12.15](https://arxiv.org/abs/2612.24836), Mind the Cache: Agentic KV Memory Control for World Action Models, [website](https://artificer-ai-lab.github.io/AMiND/)
+  **Task · Manipulation**
+
 - [arXiv 2026.12.15](https://arxiv.org/abs/2612.24612), CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly
   **Task · Manipulation**
 
@@ -1272,6 +1278,12 @@ The agent selects, sequences or supervises existing skills or policies. The exec
 
 The agent builds or improves a separate robot policy or reusable skill through data collection, feedback, program revision or training.
 
+- [arXiv 2026.12.16](https://arxiv.org/abs/2612.26114), Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution, [website](https://jin-cao-tma.github.io/narcissus/), [GitHub](https://github.com/robota-ai/robota)
+  **Task · Manipulation**
+
+- [arXiv 2026.12.15](https://arxiv.org/abs/2612.24939), RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation
+  **Task · Manipulation**
+
 - [arXiv 2026.12.15](https://arxiv.org/abs/2612.23648), SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies
   **Task · Manipulation**
 
@@ -2099,6 +2111,12 @@ The model that reasons about the task is trained to produce robot actions or exe
 
 These works evaluate capabilities across architectures or study components such as perception, simulators, robot design and safety.
 
+- [arXiv 2026.12.15](https://arxiv.org/abs/2612.24999), Hierarchical Policy Learning for Dexterous Manipulation: Status and Future, [website](https://sage-physicalai.github.io/dexmanip_survey.github.io/)
+  **Survey scope**
+
+- [arXiv 2026.12.15](https://arxiv.org/abs/2612.25122), RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents, [website](https://scalelab-evolve.github.io/roborsibench.github.io/)
+  **Evaluation**
+
 - [arXiv 2026.12.14](https://arxiv.org/abs/2612.23203), CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities
   **Evaluation**
 
@@ -2141,7 +2159,7 @@ These works evaluate capabilities across architectures or study components such 
 - 🌟[arXiv 2026.12.09](https://arxiv.org/abs/2612.15352), Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work, [website](http://www.robot-daily-exam.com), [GitHub](https://github.com/tapeo-ai/robot-daily-exam)
   **Evaluation**
 
-- [Science Robotics 2026.12.09](https://www.science.org/doi/10.1126/scirobotics.aej9312), Robot learning: From the decade of action to the decade of interaction, [X · author: steerable skills, persistent corrections and knowledge transfer](https://x.com/danfei_xu/status/2130845800959803787) (341 likes · 16,869 views · Dec 16, 2026)
+- [Science Robotics 2026.12.09](https://www.science.org/doi/10.1126/scirobotics.aej9312), Robot learning: From the decade of action to the decade of interaction, [X · author: steerable skills, persistent corrections and knowledge transfer](https://x.com/danfei_xu/status/2130845800959803787) (343 likes · 17,191 views · Dec 17, 2026)
   **Survey scope**
 
 - [arXiv 2026.12.09](https://arxiv.org/abs/2612.15228), RoboExam: A Shared-Task Benchmark for Robotic Components and Systems, [GitHub](https://github.com/roboexam/roboexam.github.io)
