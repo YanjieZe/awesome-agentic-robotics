@@ -38,6 +38,9 @@ S1 is the policy or skill that turns a goal into robot motion. Each paper appear
 
 The agent issues robot commands or generates the control program that executes them.
 
+- 🌟[Zenodo 2026.12.16](https://doi.org/10.5281/zenodo.25306657), Just Because You're Too Late: How Physics Shapes the Value of Information in Streaming Robot-Use Agents, [GitHub](https://github.com/mikamikasuki/StreamingRUA)
+  **Task · Manipulation**
+
 - [arXiv 2026.12.15](https://arxiv.org/abs/2612.23704), ReScope-H: Breakpoint-Driven Minimal-Disruption Plan Repair for Heterogeneous Multi-Robot Collaboration
   **Task · Interaction & Collaboration**
 
