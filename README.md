@@ -44,6 +44,9 @@ The agent issues robot commands or generates the control program that executes t
 - [arXiv 2026.12.14](https://arxiv.org/abs/2612.22771), LinkAgent 1.0: Bridging Continuous Human-Robot Interaction and Long-Horizon Embodied Task Execution
   **Task · Interaction & Collaboration + Loco-Manipulation**
 
+- [Zenodo 2026.12.14](https://doi.org/10.5281/zenodo.25214329), The Peak Attracts Hypocritical Allegiance, While Dusk Witnesses Devout Believers, [GitHub](https://github.com/mikamikasuki/The-Peak-attracts-hypocritical-allegiance-while-Dusk-witnesses-devout-believers)
+  **Task · Manipulation**
+
 - 🌟[arXiv 2026.12.14](https://arxiv.org/abs/2612.22791), Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents, [GitHub](https://github.com/DataArcTech/Bayesian-RUA)
   **Task · Manipulation**
 
