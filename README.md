@@ -38,6 +38,12 @@ S1 is the policy or skill that turns a goal into robot motion. Each paper appear
 
 The agent issues robot commands or generates the control program that executes them.
 
+- 🌟[arXiv 2026.12.16](https://arxiv.org/abs/2612.26902), StreamRUA: Full-Duplex Streaming Robot-Use Agents, [GitHub](https://github.com/synsis/StreamRUA)
+  **Task · Manipulation**
+
+- [arXiv 2026.12.16](https://arxiv.org/abs/2612.26338), Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via Dynamically Stratified GRPO
+  **Task · Manipulation**
+
 - [arXiv 2026.12.15](https://arxiv.org/abs/2612.23704), ReScope-H: Breakpoint-Driven Minimal-Disruption Plan Repair for Heterogeneous Multi-Robot Collaboration
   **Task · Interaction & Collaboration**
 
@@ -404,6 +410,12 @@ The agent issues robot commands or generates the control program that executes t
 
 The agent selects, sequences or supervises existing skills or policies. The executor translates each subgoal into motion.
 
+- [arXiv 2026.12.16](https://arxiv.org/abs/2612.27056), Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems
+  **Task · Manipulation + Locomotion & Navigation**
+
+- [arXiv 2026.12.16](https://arxiv.org/abs/2612.26742), Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation, [website](https://legend717.github.io/astra-guide-vla-website/)
+  **Task · Manipulation**
+
 - [arXiv 2026.12.15](https://arxiv.org/abs/2612.24820), Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention
   **Task · Manipulation**
 
@@ -515,7 +527,7 @@ The agent selects, sequences or supervises existing skills or policies. The exec
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.05148), CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning
   **Task · Manipulation**
 
-- [arXiv 2026.12.03](https://arxiv.org/abs/2612.05833), ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors, [X · Sehoon Ha’s on-demand reasoning and silent motion adaptation demos](https://x.com/sehoonha/status/2128517844937613351) (54 likes · 5,354 views · Dec 4, 2026)
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.05833), ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors
   **Task · Loco-Manipulation**
 
 - [arXiv 2026.12.02](https://arxiv.org/abs/2612.02952), ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems
@@ -1278,6 +1290,12 @@ The agent selects, sequences or supervises existing skills or policies. The exec
 
 The agent builds or improves a separate robot policy or reusable skill through data collection, feedback, program revision or training.
 
+- [arXiv 2026.12.16](https://arxiv.org/abs/2612.26920), TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning
+  **Task · Manipulation**
+
+- [arXiv 2026.12.16](https://arxiv.org/abs/2612.26639), Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments
+  **Task · Manipulation**
+
 - [arXiv 2026.12.16](https://arxiv.org/abs/2612.26114), Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution, [website](https://jin-cao-tma.github.io/narcissus/), [GitHub](https://github.com/robota-ai/robota)
   **Task · Manipulation**
 
@@ -1460,7 +1478,7 @@ The agent builds or improves a separate robot policy or reusable skill through d
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.40568), LabApprentice: Towards Harness-Level Recursive Self-Improvement for Wetlab Robotics
   **Task · Manipulation**
 
-- 🌟[arXiv 2026.11.30](https://arxiv.org/abs/2611.41502), SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning, [website](https://simscale-agentic.github.io/), [GitHub](https://github.com/ARISE-Initiative/simscale), [X](https://x.com/RogerDai1217/status/2128165123982344701) — author release: agentic simulation data scaling; 579 likes, 68,215 views (checked 2026.12.14)
+- 🌟[arXiv 2026.11.30](https://arxiv.org/abs/2611.41502), SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning, [website](https://simscale-agentic.github.io/), [GitHub](https://github.com/ARISE-Initiative/simscale)
   **Task · Manipulation**
 
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41846), Harness²: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation
@@ -1916,7 +1934,7 @@ The model that reasons about the task is trained to produce robot actions or exe
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.02557), Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning
   **Task · Manipulation**
 
-- [arXiv 2026.11.30](https://arxiv.org/abs/2611.41797), RoMA: VLM as Universal Robot Policy via Environment Scaling, [website](https://vlm-as-policy.github.io/RoMA), [X](https://x.com/liuziwei7/status/2128494022822101171) — author release: environment scaling and zero-shot transfer; 237 likes, 19,774 views (checked 2026.12.06)
+- [arXiv 2026.11.30](https://arxiv.org/abs/2611.41797), RoMA: VLM as Universal Robot Policy via Environment Scaling, [website](https://vlm-as-policy.github.io/RoMA)
   **Task · Manipulation**
 - [arXiv 2026.11.29](https://arxiv.org/abs/2611.39553), AWAM-0: Agentic World Action Model for Embodied Intelligence, [GitHub](https://github.com/ruiqi-song/AWAM)
   **Task · Manipulation**
@@ -2159,7 +2177,7 @@ These works evaluate capabilities across architectures or study components such 
 - 🌟[arXiv 2026.12.09](https://arxiv.org/abs/2612.15352), Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work, [website](http://www.robot-daily-exam.com), [GitHub](https://github.com/tapeo-ai/robot-daily-exam)
   **Evaluation**
 
-- [Science Robotics 2026.12.09](https://www.science.org/doi/10.1126/scirobotics.aej9312), Robot learning: From the decade of action to the decade of interaction, [X · author: steerable skills, persistent corrections and knowledge transfer](https://x.com/danfei_xu/status/2130845800959803787) (343 likes · 17,191 views · Dec 17, 2026)
+- [Science Robotics 2026.12.09](https://www.science.org/doi/10.1126/scirobotics.aej9312), Robot learning: From the decade of action to the decade of interaction, [X · author: steerable skills, persistent corrections and knowledge transfer](https://x.com/danfei_xu/status/2130845800959803787) (344 likes · 17,388 views · Dec 18, 2026)
   **Survey scope**
 
 - [arXiv 2026.12.09](https://arxiv.org/abs/2612.15228), RoboExam: A Shared-Task Benchmark for Robotic Components and Systems, [GitHub](https://github.com/roboexam/roboexam.github.io)
