@@ -38,6 +38,15 @@ S1 is the policy or skill that turns a goal into robot motion. Each paper appear
 
 The agent issues robot commands or generates the control program that executes them.
 
+- [arXiv 2026.12.17](https://arxiv.org/abs/2612.28275), SuperServo: How Can Precise System 0 Empower System 2 for Robotics?
+  **Task · Manipulation**
+
+- [arXiv 2026.12.17](https://arxiv.org/abs/2612.27860), Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents
+  **Task · Manipulation**
+
+- [arXiv 2026.12.17](https://arxiv.org/abs/2612.29099), HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks
+  **Task · Manipulation**
+
 - 🌟[arXiv 2026.12.16](https://arxiv.org/abs/2612.26902), StreamRUA: Full-Duplex Streaming Robot-Use Agents, [GitHub](https://github.com/synsis/StreamRUA)
   **Task · Manipulation**
 
@@ -409,6 +418,12 @@ The agent issues robot commands or generates the control program that executes t
 ## Agent Controls Policies
 
 The agent selects, sequences or supervises existing skills or policies. The executor translates each subgoal into motion.
+
+- [Project release 2026.12.18](https://nvlabs.github.io/SuperSONIC/SuperSONIC_v0.pdf), SuperSONIC: Scaling and Unifying Perceptive Skills for Humanoid Loco-manipulation, [website](https://nvlabs.github.io/SuperSONIC/), [X · author release and unified perceptive control](https://x.com/zhengyiluo/status/2133984763841241525) (873 likes · 106,293 views · Dec 19, 2026)
+  **Task · Loco-Manipulation**
+
+- 🌟[arXiv 2026.12.17](https://arxiv.org/abs/2612.28726), RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments, [website](https://rac-nav.github.io/), [GitHub](https://github.com/SII-ESILab/RAC-Nav)
+  **Task · Locomotion & Navigation**
 
 - [arXiv 2026.12.16](https://arxiv.org/abs/2612.27056), Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems
   **Task · Manipulation + Locomotion & Navigation**
@@ -1290,6 +1305,18 @@ The agent selects, sequences or supervises existing skills or policies. The exec
 
 The agent builds or improves a separate robot policy or reusable skill through data collection, feedback, program revision or training.
 
+- [arXiv 2026.12.17](https://arxiv.org/abs/2612.29333), WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming
+  **Task · Manipulation**
+
+- [arXiv 2026.12.17](https://arxiv.org/abs/2612.28589), ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement, [website](https://rsi-humanoid-soccer.github.io/rsi_humanoid_soccer/), [GitHub](https://github.com/rsi-humanoid-soccer/rsi_humanoid_soccer)
+  **Task · Loco-Manipulation**
+
+- [arXiv 2026.12.17](https://arxiv.org/abs/2612.28344), GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?, [website](https://oscarhuangwind.github.io/GrimoDex/)
+  **Task · Manipulation**
+
+- 🌟[arXiv 2026.12.16](https://arxiv.org/abs/2612.27471), Scaling Unattended Evolution of Robot-Use Agents in the Real World, [website](https://hydrofoooil.github.io/COHERE/), [GitHub](https://github.com/PhysicalRSI/COHERE)
+  **Task · Manipulation**
+
 - [arXiv 2026.12.16](https://arxiv.org/abs/2612.26920), TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning
   **Task · Manipulation**
 
@@ -1868,6 +1895,12 @@ The agent builds or improves a separate robot policy or reusable skill through d
 
 The model that reasons about the task is trained to produce robot actions or executable action programs.
 
+- [arXiv 2026.12.17](https://arxiv.org/abs/2612.28879), Native-RUA: Learning to Use Robots Beyond Action Policies
+  **Task · Manipulation**
+
+- 🌟[arXiv 2026.12.17](https://arxiv.org/abs/2612.29072), PEAR-Go: Learning to Use Robots Efficiently, [GitHub](https://github.com/czg1225/PEAR-Go)
+  **Task · Manipulation**
+
 - [arXiv 2026.12.14](https://arxiv.org/abs/2612.21840), Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents
   **Task · Manipulation**
 
@@ -1907,7 +1940,7 @@ The model that reasons about the task is trained to produce robot actions or exe
 - [arXiv 2026.12.07](https://arxiv.org/abs/2612.12202), Listen, Speak, and Move: Controllable Whole-Body Conversational Interaction from Avatars to Humanoids, [website](https://listen-speak-move.github.io), [GitHub](https://github.com/Listen-Speak-Move/listen-speak-move.github.io)
   **Task · Interaction & Collaboration**
 
-- 🌟[Project release 2026.12.04](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf), FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning, [website](https://xiyuanyang45.github.io/FlashRobo/), [GitHub](https://github.com/xiyuanyang45/FlashRobo), [X](https://x.com/LingjieChen127/status/2128991236186910849) — author release: near-real-time reasoning policy; 328 likes, 54,832 views (checked 2026.12.06)
+- 🌟[Project release 2026.12.04](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf), FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning, [website](https://xiyuanyang45.github.io/FlashRobo/), [GitHub](https://github.com/xiyuanyang45/FlashRobo)
   **Task · Manipulation**
 
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.05163), From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training
@@ -2128,6 +2161,12 @@ The model that reasons about the task is trained to produce robot actions or exe
 ## Related evaluations and resources
 
 These works evaluate capabilities across architectures or study components such as perception, simulators, robot design and safety.
+
+- [arXiv 2026.12.17](https://arxiv.org/abs/2612.28817), ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments, [website](https://www.cardinal-agi.com/benchmark/arc-agi-3d)
+  **Evaluation**
+
+- [arXiv 2026.12.16](https://arxiv.org/abs/2612.25837), Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents
+  **Evaluation**
 
 - [arXiv 2026.12.15](https://arxiv.org/abs/2612.24999), Hierarchical Policy Learning for Dexterous Manipulation: Status and Future, [website](https://sage-physicalai.github.io/dexmanip_survey.github.io/)
   **Survey scope**
