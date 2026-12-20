@@ -3,38 +3,38 @@
 <style>.paper{fill:#f7f9f9}.ink{fill:#152f39}.muted{fill:#51666e}.grid{fill:#dce5e6}.teal{fill:#00786f}.bar{fill:#85c9be}.accent{fill:#ad491e}.line{stroke:#00786f}@media (prefers-color-scheme:dark){.paper{fill:#101a21}.ink{fill:#edf5f6}.muted{fill:#a6bdc5}.grid{fill:#293b45}.teal{fill:#5dd5c1}.bar{fill:#307e78}.accent{fill:#ffac73}.line{stroke:#5dd5c1}}</style>
 <rect x="0.00" y="0.00" width="900.00" height="387.00" class="paper"/>
 <text x="30" y="42" font-size="25" class="ink" text-anchor="start" font-weight="700">Tasks</text>
-<text x="30" y="71" font-size="16" class="muted" text-anchor="start" font-weight="400">968 tags across 904 papers · each assigned task counts once per paper</text>
+<text x="30" y="71" font-size="16" class="muted" text-anchor="start" font-weight="400">970 tags across 906 papers · each assigned task counts once per paper</text>
 <text x="30" y="111" font-size="15" class="muted" text-anchor="start" font-weight="400">Category</text>
 <text x="375" y="111" font-size="15" class="muted" text-anchor="end" font-weight="400">Count</text>
 <text x="469" y="111" font-size="15" class="muted" text-anchor="end" font-weight="400">Share</text>
 <text x="870" y="111" font-size="15" class="muted" text-anchor="end" font-weight="400">Dec 2025 – Nov 2026</text>
 <rect x="30.00" y="123.00" width="840.00" height="1.00" class="grid"/>
 <text x="30" y="156" font-size="18" class="ink" text-anchor="start" font-weight="400">Manipulation</text>
-<text x="375" y="156" font-size="18" class="ink" text-anchor="end" font-weight="400">554</text>
+<text x="375" y="156" font-size="18" class="ink" text-anchor="end" font-weight="400">555</text>
 <text x="469" y="156" font-size="18" class="teal" text-anchor="end" font-weight="700">57.2%</text>
 <rect x="488.00" y="145.00" width="174.00" height="10.00" class="grid"/>
-<rect x="488.00" y="145.00" width="99.58" height="10.00" class="teal"/>
+<rect x="488.00" y="145.00" width="99.56" height="10.00" class="teal"/>
 <polyline points="708.00,155.57 722.00,155.57 736.00,147.00 750.00,151.39 764.00,149.61 778.00,150.64 792.00,144.78 806.00,141.74 820.00,144.89 834.00,140.76 848.00,143.08 862.00,142.69" fill="none" class="line" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="862" cy="142.69" r="3.5" class="teal"/>
 <rect x="30.00" y="177.00" width="840.00" height="1.00" class="grid"/>
 <text x="30" y="210" font-size="18" class="ink" text-anchor="start" font-weight="400">Locomotion &amp; Navigation</text>
-<text x="375" y="210" font-size="18" class="ink" text-anchor="end" font-weight="400">201</text>
+<text x="375" y="210" font-size="18" class="ink" text-anchor="end" font-weight="400">202</text>
 <text x="469" y="210" font-size="18" class="teal" text-anchor="end" font-weight="700">20.8%</text>
 <rect x="488.00" y="199.00" width="174.00" height="10.00" class="grid"/>
-<rect x="488.00" y="199.00" width="36.13" height="10.00" class="teal"/>
+<rect x="488.00" y="199.00" width="36.24" height="10.00" class="teal"/>
 <polyline points="708.00,203.86 722.00,206.71 736.00,216.38 750.00,210.27 764.00,214.04 778.00,211.91 792.00,211.37 806.00,212.58 820.00,214.68 834.00,214.98 848.00,215.51 862.00,210.82" fill="none" class="line" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="862" cy="210.82" r="3.5" class="teal"/>
 <rect x="30.00" y="231.00" width="840.00" height="1.00" class="grid"/>
 <text x="30" y="264" font-size="18" class="ink" text-anchor="start" font-weight="400">Interaction &amp; Collaboration</text>
 <text x="375" y="264" font-size="18" class="ink" text-anchor="end" font-weight="400">125</text>
 <text x="469" y="264" font-size="18" class="teal" text-anchor="end" font-weight="700">12.9%</text>
 <rect x="488.00" y="253.00" width="174.00" height="10.00" class="grid"/>
-<rect x="488.00" y="253.00" width="22.47" height="10.00" class="teal"/>
+<rect x="488.00" y="253.00" width="22.42" height="10.00" class="teal"/>
 <polyline points="708.00,263.57 722.00,263.57 736.00,264.23 750.00,264.27 764.00,261.09 778.00,260.45 792.00,268.33 806.00,270.79 820.00,263.42 834.00,269.84 848.00,270.29 862.00,272.88" fill="none" class="line" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="862" cy="272.88" r="3.5" class="teal"/>
 <rect x="30.00" y="285.00" width="840.00" height="1.00" class="grid"/>
 <text x="30" y="318" font-size="18" class="ink" text-anchor="start" font-weight="400">Loco-Manipulation</text>
 <text x="375" y="318" font-size="18" class="ink" text-anchor="end" font-weight="400">88</text>
 <text x="469" y="318" font-size="18" class="teal" text-anchor="end" font-weight="700">9.1%</text>
 <rect x="488.00" y="307.00" width="174.00" height="10.00" class="grid"/>
-<rect x="488.00" y="307.00" width="15.82" height="10.00" class="teal"/>
+<rect x="488.00" y="307.00" width="15.79" height="10.00" class="teal"/>
 <polyline points="708.00,329.00 722.00,326.14 736.00,324.38 750.00,326.07 764.00,327.26 778.00,329.00 792.00,327.52 806.00,326.89 820.00,329.00 834.00,326.42 848.00,323.12 862.00,325.61" fill="none" class="line" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="862" cy="325.61" r="3.5" class="teal"/>
 <text x="30" y="364" font-size="15" class="muted" text-anchor="start" font-weight="400">Bars show all-time shares. Lines show monthly shares on the same 0–100% scale.</text>
 </svg>

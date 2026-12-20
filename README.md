@@ -47,6 +47,12 @@ The agent issues robot commands or generates the control program that executes t
 - [arXiv 2026.12.17](https://arxiv.org/abs/2612.29099), HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks
   **Task · Manipulation**
 
+- [arXiv 2026.12.17](https://arxiv.org/abs/2612.28172), CrossViewReasoner: Spatial Reasoning for Active Perception, [GitHub](https://github.com/ZhongyaoTuo/CrossViewReasoner)
+  **Task · Locomotion & Navigation**
+
+- [arXiv 2026.12.17](https://arxiv.org/abs/2612.27959), Language-Guided Manipulation Planning with Implicit and Explicit Specifications
+  **Task · Manipulation**
+
 - 🌟[arXiv 2026.12.16](https://arxiv.org/abs/2612.26902), StreamRUA: Full-Duplex Streaming Robot-Use Agents, [GitHub](https://github.com/synsis/StreamRUA)
   **Task · Manipulation**
 
@@ -419,7 +425,7 @@ The agent issues robot commands or generates the control program that executes t
 
 The agent selects, sequences or supervises existing skills or policies. The executor translates each subgoal into motion.
 
-- [Project release 2026.12.18](https://nvlabs.github.io/SuperSONIC/SuperSONIC_v0.pdf), SuperSONIC: Scaling and Unifying Perceptive Skills for Humanoid Loco-manipulation, [website](https://nvlabs.github.io/SuperSONIC/), [X · author release and unified perceptive control](https://x.com/zhengyiluo/status/2133984763841241525) (873 likes · 106,293 views · Dec 19, 2026)
+- [Project release 2026.12.18](https://nvlabs.github.io/SuperSONIC/SuperSONIC_v0.pdf), SuperSONIC: Scaling and Unifying Perceptive Skills for Humanoid Loco-manipulation, [website](https://nvlabs.github.io/SuperSONIC/), [X · author release and unified perceptive control](https://x.com/zhengyiluo/status/2133984763841241525) (1,300 likes · 200,378 views · Dec 20, 2026)
   **Task · Loco-Manipulation**
 
 - 🌟[arXiv 2026.12.17](https://arxiv.org/abs/2612.28726), RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments, [website](https://rac-nav.github.io/), [GitHub](https://github.com/SII-ESILab/RAC-Nav)
