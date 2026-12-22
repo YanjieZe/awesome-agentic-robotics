@@ -38,6 +38,12 @@ S1 is the policy or skill that turns a goal into robot motion. Each paper appear
 
 The agent issues robot commands or generates the control program that executes them.
 
+- [arXiv 2026.12.21](https://arxiv.org/abs/2612.35138), A Cross-Embodiment Agent for Humanoid Loco-Manipulation
+  **Task · Loco-Manipulation**
+
+- [arXiv 2026.12.21](https://arxiv.org/abs/2612.34237), Embodied Interaction Harness: A Real-Time Runtime for Multimodal Human-Robot Interaction
+  **Task · Interaction & Collaboration**
+
 - 🌟[arXiv 2026.12.18](https://arxiv.org/abs/2612.30655), AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation, [GitHub](https://github.com/Admire-ljb/AeroDive)
   **Task · Locomotion & Navigation**
 
@@ -1314,6 +1320,12 @@ The agent selects, sequences or supervises existing skills or policies. The exec
 
 The agent builds or improves a separate robot policy or reusable skill through data collection, feedback, program revision or training.
 
+- [arXiv 2026.12.21](https://arxiv.org/abs/2612.35514), Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots
+  **Task · Loco-Manipulation**
+
+- [arXiv 2026.12.21](https://arxiv.org/abs/2612.35284), Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration
+  **Task · Manipulation**
+
 - [arXiv 2026.12.20](https://arxiv.org/abs/2612.32725), WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control, [website](https://wbc-agent.github.io/), [GitHub](https://github.com/sihengz02/WBC-Agent)
   **Task · Loco-Manipulation**
 
@@ -1922,8 +1934,14 @@ The agent builds or improves a separate robot policy or reusable skill through d
 
 The model that reasons about the task is trained to produce robot actions or executable action programs.
 
+- 🌟[arXiv 2026.12.20](https://arxiv.org/abs/2612.33213), Movens-Live: Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion, [website](https://movens-live.github.io/), [GitHub](https://github.com/yediong/Movens-Live)
+  **Task · Interaction & Collaboration**
+
 - 🌟[arXiv 2026.12.18](https://arxiv.org/abs/2612.30215), WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents, [GitHub](https://github.com/ZYT-AIM/WorldWalker)
   **Task · Locomotion & Navigation**
+
+- [arXiv 2026.12.18](https://arxiv.org/abs/2612.31345), AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning, [website](https://auro-rua.github.io/)
+  **Task · Manipulation**
 
 - [arXiv 2026.12.17](https://arxiv.org/abs/2612.28879), Native-RUA: Learning to Use Robots Beyond Action Policies
   **Task · Manipulation**
@@ -2196,6 +2214,9 @@ These works evaluate capabilities across architectures or study components such 
   **Evaluation**
 
 - [arXiv 2026.12.16](https://arxiv.org/abs/2612.25837), Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents
+  **Evaluation**
+
+- 🌟[arXiv 2026.12.16](https://arxiv.org/abs/2612.27404), COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks, [website](https://worv-ai.github.io/COOK-E/), [GitHub](https://github.com/worv-ai/COOK-E)
   **Evaluation**
 
 - [arXiv 2026.12.15](https://arxiv.org/abs/2612.24999), Hierarchical Policy Learning for Dexterous Manipulation: Status and Future, [website](https://sage-physicalai.github.io/dexmanip_survey.github.io/)
