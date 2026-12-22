@@ -38,6 +38,9 @@ S1 is the policy or skill that turns a goal into robot motion. Each paper appear
 
 The agent issues robot commands or generates the control program that executes them.
 
+- 🌟[arXiv 2026.12.18](https://arxiv.org/abs/2612.30655), AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation, [GitHub](https://github.com/Admire-ljb/AeroDive)
+  **Task · Locomotion & Navigation**
+
 - [arXiv 2026.12.17](https://arxiv.org/abs/2612.28275), SuperServo: How Can Precise System 0 Empower System 2 for Robotics?
   **Task · Manipulation**
 
@@ -1311,6 +1314,24 @@ The agent selects, sequences or supervises existing skills or policies. The exec
 
 The agent builds or improves a separate robot policy or reusable skill through data collection, feedback, program revision or training.
 
+- [arXiv 2026.12.20](https://arxiv.org/abs/2612.32725), WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control, [website](https://wbc-agent.github.io/), [GitHub](https://github.com/sihengz02/WBC-Agent)
+  **Task · Loco-Manipulation**
+
+- [arXiv 2026.12.19](https://arxiv.org/abs/2612.32134), CodeMotion: Agentic, Teleop-Free Humanoid Loco-Manipulation Data Generation with Human Motion Priors
+  **Task · Loco-Manipulation**
+
+- [arXiv 2026.12.18](https://arxiv.org/abs/2612.29980), InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation
+  **Task · Loco-Manipulation**
+
+- [arXiv 2026.12.18](https://arxiv.org/abs/2612.31059), ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback, [website](https://execworld.github.io/), [GitHub](https://github.com/ExecWorld/execworld)
+  **Task · Manipulation**
+
+- [arXiv 2026.12.18](https://arxiv.org/abs/2612.31359), Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis
+  **Task · Loco-Manipulation**
+
+- [arXiv 2026.12.17](https://arxiv.org/abs/2612.29497), Targeted Reinforcement Learning via Agentic Programmatic Exploration
+  **Task · Loco-Manipulation**
+
 - [arXiv 2026.12.17](https://arxiv.org/abs/2612.29333), WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming
   **Task · Manipulation**
 
@@ -1901,6 +1922,9 @@ The agent builds or improves a separate robot policy or reusable skill through d
 
 The model that reasons about the task is trained to produce robot actions or executable action programs.
 
+- 🌟[arXiv 2026.12.18](https://arxiv.org/abs/2612.30215), WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents, [GitHub](https://github.com/ZYT-AIM/WorldWalker)
+  **Task · Locomotion & Navigation**
+
 - [arXiv 2026.12.17](https://arxiv.org/abs/2612.28879), Native-RUA: Learning to Use Robots Beyond Action Policies
   **Task · Manipulation**
 
@@ -2222,7 +2246,7 @@ These works evaluate capabilities across architectures or study components such 
 - 🌟[arXiv 2026.12.09](https://arxiv.org/abs/2612.15352), Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work, [website](http://www.robot-daily-exam.com), [GitHub](https://github.com/tapeo-ai/robot-daily-exam)
   **Evaluation**
 
-- [Science Robotics 2026.12.09](https://www.science.org/doi/10.1126/scirobotics.aej9312), Robot learning: From the decade of action to the decade of interaction, [X · author: steerable skills, persistent corrections and knowledge transfer](https://x.com/danfei_xu/status/2130845800959803787) (344 likes · 17,388 views · Dec 18, 2026)
+- [Science Robotics 2026.12.09](https://www.science.org/doi/10.1126/scirobotics.aej9312), Robot learning: From the decade of action to the decade of interaction, [X · author: steerable skills, persistent corrections and knowledge transfer](https://x.com/danfei_xu/status/2130845800959803787) (346 likes · 17,847 views · Dec 22, 2026)
   **Survey scope**
 
 - [arXiv 2026.12.09](https://arxiv.org/abs/2612.15228), RoboExam: A Shared-Task Benchmark for Robotic Components and Systems, [GitHub](https://github.com/roboexam/roboexam.github.io)
