@@ -13,15 +13,15 @@ Project repositories may contain code, data, or the authors’ project page. The
 | Rank | Method | Total stars | Repositories | Median stars | Paper coverage |
 | ---: | --- | ---: | ---: | ---: | ---: |
 | 1 | [Agent Controls Policies](#agent-controls-policies) | 11,218 | 172 | 3 | 172/425 |
-| 2 | [Agent Learns to Be Robot](#agent-learns-to-be-robot) | 9,109 | 69 | 14 | 69/129 |
-| 3 | [Agent Uses Robot](#agent-uses-robot) | 8,277 | 90 | 9 | 90/183 |
-| 4 | [Agent Trains Robot](#agent-trains-robot) | 7,662 | 131 | 4 | 132/274 |
+| 2 | [Agent Learns to Be Robot](#agent-learns-to-be-robot) | 9,110 | 69 | 14 | 69/129 |
+| 3 | [Agent Uses Robot](#agent-uses-robot) | 8,278 | 90 | 9 | 90/183 |
+| 4 | [Agent Trains Robot](#agent-trains-robot) | 7,663 | 131 | 4 | 132/274 |
 
 ## Four tasks by total stars
 
 | Rank | Task | Total stars | Repositories | Median stars | Paper coverage |
 | ---: | --- | ---: | ---: | ---: | ---: |
-| 1 | [Manipulation](#manipulation) | 29,052 | 292 | 9 | 295/587 |
+| 1 | [Manipulation](#manipulation) | 29,053 | 292 | 9 | 295/587 |
 | 2 | [Locomotion & Navigation](#locomotion--navigation) | 2,928 | 90 | 3 | 90/213 |
 | 3 | [Loco-Manipulation](#loco-manipulation) | 2,067 | 45 | 9 | 45/98 |
 | 4 | [Interaction & Collaboration](#interaction--collaboration) | 554 | 47 | 2 | 47/130 |
@@ -37,7 +37,7 @@ Project repositories may contain code, data, or the authors’ project page. The
 | 1 | [capgym/cap-x](https://github.com/capgym/cap-x) | 983 | [CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation](https://arxiv.org/abs/2603.22435) |
 | 2 | [Open-RUA/uni-robot-agent](https://github.com/Open-RUA/uni-robot-agent) | 790 | [Democratizing Robot-Use Agents: A Unified Harness with Open Models](https://arxiv.org/abs/2611.01560) |
 | 3 | [showlab/Show-Harness](https://github.com/showlab/Show-Harness) | 688 | [Show-Harness: Just a VLM Agent Can Play Robots](https://arxiv.org/abs/2609.10522) |
-| 4 | [DAGroup-PKU/PyRUA-Lean](https://github.com/DAGroup-PKU/PyRUA-Lean) | 594 | [Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success but 65% Fewer Tokens](https://arxiv.org/abs/2610.01939) |
+| 4 | [DAGroup-PKU/PyRUA-Lean](https://github.com/DAGroup-PKU/PyRUA-Lean) | 595 | [Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success but 65% Fewer Tokens](https://arxiv.org/abs/2610.01939) |
 | 5 | [BinceQu/RoboHarness](https://github.com/BinceQu/RoboHarness) | 581 | [RoboHarness: A Simple Harness Outperforms VLA and World Action Models](https://arxiv.org/abs/2610.14018) |
 | 6 | [HexaFuture/HexaShell](https://github.com/HexaFuture/HexaShell) | 527 | [HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World](https://arxiv.org/abs/2610.23479) |
 | 7 | [robot-agent-exploration/rax](https://github.com/robot-agent-exploration/rax) | 473 | [Scaling Online Exploration for Robot Agents](https://arxiv.org/abs/2610.22496) |
@@ -313,7 +313,7 @@ Project repositories may contain code, data, or the authors’ project page. The
 | 1 | [air-embodied-brain/Zetta-Embodiment](https://github.com/air-embodied-brain/Zetta-Embodiment) | 1,349 | [Zetta ζ: An Efficient Closed-Loop Embodied Harness for Self-Evolving Physical Intelligence](https://arxiv.org/abs/2608.16590) |
 | 2 | [NVlabs/ASPIRE](https://github.com/NVlabs/ASPIRE) | 1,154 | [ASPIRE: Agentic /Skills Discovery for Robotics](https://arxiv.org/abs/2607.00272) |
 | 3 | [jushengzhang/robot-weight-debugging](https://github.com/jushengzhang/robot-weight-debugging) | 760 | [Can LLMs Debug Robots by Editing Their Weights?](https://arxiv.org/abs/2611.09376) |
-| 4 | [DAGroup-PKU/PyRUA-Lean](https://github.com/DAGroup-PKU/PyRUA-Lean) | 594 | [PyRUA-DataFarm: LLM Agent as a Cost-Efficient Teleoperator for Real-Ready Robot Data](https://arxiv.org/abs/2611.05320) |
+| 4 | [DAGroup-PKU/PyRUA-Lean](https://github.com/DAGroup-PKU/PyRUA-Lean) | 595 | [PyRUA-DataFarm: LLM Agent as a Cost-Efficient Teleoperator for Real-Ready Robot Data](https://arxiv.org/abs/2611.05320) |
 | 5 | [NVlabs/sage](https://github.com/NVlabs/sage) | 461 | [SAGE: Scalable Agentic 3D Scene Generation for Embodied AI](https://arxiv.org/abs/2602.10116) |
 | 6 | [NVlabs/ENPIRE](https://github.com/NVlabs/ENPIRE) | 402 | [ENPIRE: Agentic Robot Policy Self-Improvement in the Real World](https://arxiv.org/abs/2606.19980) |
 | 7 | [NVlabs/USDCraft](https://github.com/NVlabs/USDCraft) | 369 | [USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation](https://arxiv.org/abs/2612.03411) |
@@ -452,8 +452,8 @@ Project repositories may contain code, data, or the authors’ project page. The
 | 2 | [mit-han-lab/pear](https://github.com/mit-han-lab/pear) | 1,475 | [Training Reasoning Models in Simulation to Natively Use Real Robots](https://arxiv.org/abs/2611.18562) |
 | 3 | [roboterax/Fast-RUA](https://github.com/roboterax/Fast-RUA) | 964 | [Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/abs/2612.06021) |
 | 4 | [allenai/molmoact2](https://github.com/allenai/molmoact2) | 849 | [MolmoAct2: Action Reasoning Models for Real-world Deployment](https://arxiv.org/abs/2605.02881) |
-| 5 | [DAGroup-PKU/PyRUA-Lean](https://github.com/DAGroup-PKU/PyRUA-Lean) | 594 | [PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172) |
-| 5 | [Sage-PhysicalAI/SageVLA-A-series](https://github.com/Sage-PhysicalAI/SageVLA-A-series) | 594 | [SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning](https://arxiv.org/abs/2612.06090) |
+| 5 | [DAGroup-PKU/PyRUA-Lean](https://github.com/DAGroup-PKU/PyRUA-Lean) | 595 | [PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172) |
+| 6 | [Sage-PhysicalAI/SageVLA-A-series](https://github.com/Sage-PhysicalAI/SageVLA-A-series) | 594 | [SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning](https://arxiv.org/abs/2612.06090) |
 | 7 | [TeleHuman/PRTS](https://github.com/TeleHuman/PRTS) | 580 | [PRTS: A Primitive Reasoning and Tasking System via Contrastive Representations](https://arxiv.org/abs/2604.27472) |
 | 8 | [hey-cjj/LAW](https://github.com/hey-cjj/LAW) | 219 | [LAW: Unifying Language, Action, and World Modeling for Agentic Physical Intelligence](https://arxiv.org/abs/2610.23334) |
 | 9 | [QwenLM/Qwen-RobotNav](https://github.com/QwenLM/Qwen-RobotNav) | 214 | [Qwen-RobotNav Technical Report: A Scalable Navigation Model Designed for an Agentic Navigation System](https://arxiv.org/abs/2606.18112) |
@@ -538,8 +538,8 @@ Project repositories may contain code, data, or the authors’ project page. The
 | 10 | [Open-RUA/uni-robot-agent](https://github.com/Open-RUA/uni-robot-agent) | 790 | [Democratizing Robot-Use Agents: A Unified Harness with Open Models](https://arxiv.org/abs/2611.01560) |
 | 11 | [jushengzhang/robot-weight-debugging](https://github.com/jushengzhang/robot-weight-debugging) | 760 | [Can LLMs Debug Robots by Editing Their Weights?](https://arxiv.org/abs/2611.09376) |
 | 12 | [showlab/Show-Harness](https://github.com/showlab/Show-Harness) | 688 | [Show-Harness: Just a VLM Agent Can Play Robots](https://arxiv.org/abs/2609.10522) |
-| 13 | [DAGroup-PKU/PyRUA-Lean](https://github.com/DAGroup-PKU/PyRUA-Lean) | 594 | [Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success but 65% Fewer Tokens](https://arxiv.org/abs/2610.01939)<br>[PyRUA-DataFarm: LLM Agent as a Cost-Efficient Teleoperator for Real-Ready Robot Data](https://arxiv.org/abs/2611.05320)<br>[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172) |
-| 13 | [Sage-PhysicalAI/SageVLA-A-series](https://github.com/Sage-PhysicalAI/SageVLA-A-series) | 594 | [SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning](https://arxiv.org/abs/2612.06090) |
+| 13 | [DAGroup-PKU/PyRUA-Lean](https://github.com/DAGroup-PKU/PyRUA-Lean) | 595 | [Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success but 65% Fewer Tokens](https://arxiv.org/abs/2610.01939)<br>[PyRUA-DataFarm: LLM Agent as a Cost-Efficient Teleoperator for Real-Ready Robot Data](https://arxiv.org/abs/2611.05320)<br>[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172) |
+| 14 | [Sage-PhysicalAI/SageVLA-A-series](https://github.com/Sage-PhysicalAI/SageVLA-A-series) | 594 | [SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning](https://arxiv.org/abs/2612.06090) |
 | 15 | [TeleHuman/PRTS](https://github.com/TeleHuman/PRTS) | 580 | [PRTS: A Primitive Reasoning and Tasking System via Contrastive Representations](https://arxiv.org/abs/2604.27472) |
 | 16 | [HexaFuture/HexaShell](https://github.com/HexaFuture/HexaShell) | 527 | [HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World](https://arxiv.org/abs/2610.23479) |
 | 17 | [robot-agent-exploration/rax](https://github.com/robot-agent-exploration/rax) | 473 | [Scaling Online Exploration for Robot Agents](https://arxiv.org/abs/2610.22496) |
