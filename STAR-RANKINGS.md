@@ -13,17 +13,17 @@ Project repositories may contain code, data, or the authors’ project page. The
 | Rank | Method | Total stars | Repositories | Median stars | Paper coverage |
 | ---: | --- | ---: | ---: | ---: | ---: |
 | 1 | [Agent Learns to Be Robot](#agent-learns-to-be-robot) | 15,357 | 76 | 13 | 76/142 |
-| 2 | [Agent Controls Policies](#agent-controls-policies) | 11,653 | 175 | 3 | 175/433 |
+| 2 | [Agent Controls Policies](#agent-controls-policies) | 11,654 | 175 | 3 | 175/433 |
 | 3 | [Agent Uses Robot](#agent-uses-robot) | 8,425 | 93 | 9 | 93/202 |
-| 4 | [Agent Trains Robot](#agent-trains-robot) | 7,796 | 139 | 3 | 140/292 |
+| 4 | [Agent Trains Robot](#agent-trains-robot) | 7,797 | 139 | 3 | 140/292 |
 
 ## Four tasks by total stars
 
 | Rank | Task | Total stars | Repositories | Median stars | Paper coverage |
 | ---: | --- | ---: | ---: | ---: | ---: |
-| 1 | [Manipulation](#manipulation) | 35,694 | 307 | 9 | 311/624 |
+| 1 | [Manipulation](#manipulation) | 35,696 | 307 | 9 | 311/624 |
 | 2 | [Locomotion & Navigation](#locomotion--navigation) | 2,974 | 96 | 3 | 96/236 |
-| 3 | [Loco-Manipulation](#loco-manipulation) | 2,097 | 47 | 9 | 47/101 |
+| 3 | [Loco-Manipulation](#loco-manipulation) | 2,098 | 47 | 9 | 47/101 |
 | 4 | [Interaction & Collaboration](#interaction--collaboration) | 559 | 48 | 2 | 48/132 |
 
 ## Projects by method
@@ -161,7 +161,7 @@ Project repositories may contain code, data, or the authors’ project page. The
 | 25 | [NVlabs/VoLoAgent](https://github.com/NVlabs/VoLoAgent) | 89 | [VoLo: A Physical Orchestrator for Open-Vocabulary Long-Horizon Manipulation](https://arxiv.org/abs/2606.07723) |
 | 26 | [lianegalanti/Pigey](https://github.com/lianegalanti/Pigey) | 83 | [Addressing the Orchestration Gap in Generalist Robots via Physical Agency](https://arxiv.org/abs/2607.21725) |
 | 27 | [EDEM-AI/AgentChord](https://github.com/EDEM-AI/AgentChord) | 71 | [From Reaction to Anticipation: Proactive Failure Recovery through Agentic Task Graph for Robotic Manipulation](https://arxiv.org/abs/2605.11951) |
-| 28 | [InfRec-Cardinal/REA](https://github.com/InfRec-Cardinal/REA) | 68 | [REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control](https://arxiv.org/abs/2610.42053) |
+| 28 | [InfRec-Cardinal/REA](https://github.com/InfRec-Cardinal/REA) | 69 | [REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control](https://arxiv.org/abs/2610.42053) |
 | 29 | [Sage-PhysicalAI/REAL](https://github.com/Sage-PhysicalAI/REAL) | 66 | [Exploratory, Communicative, and Deployable: Vision-Driven Embodied Agents for Open-World Mobile Manipulation](https://arxiv.org/abs/2607.13653) |
 | 30 | [lzyang2000/HANDOFF](https://github.com/lzyang2000/HANDOFF) | 46 | [HANDOFF: Humanoid Agentic Task-Space Whole-Body Control via Distilled Complementary Teachers](https://arxiv.org/abs/2606.06493) |
 | 31 | [marmotlab/RL2-VLA](https://github.com/marmotlab/RL2-VLA) | 45 | [RL²-VLA: Adaptive RL Latent Compositional Steering with Test-Time Scaling for Vision-Language-Action Models](https://arxiv.org/abs/2607.26991) |
@@ -358,9 +358,9 @@ Project repositories may contain code, data, or the authors’ project page. The
 | 40 | [Haaareally/AdaHVLA-Adaptive_Harness_VLA](https://github.com/Haaareally/AdaHVLA-Adaptive_Harness_VLA) | 16 | [AdaHVLA: Adaptive Harnesses for Long-Horizon Vision-Language-Action Execution](https://arxiv.org/abs/2609.29204) |
 | 40 | [Hoar012/FAR](https://github.com/Hoar012/FAR) | 16 | [FAR: Failure-Aware Retry for Test-Time Recovery and Continual Policy Improvement](https://arxiv.org/abs/2607.01111) |
 | 40 | [zju3dv/RoboRecast](https://github.com/zju3dv/RoboRecast) | 16 | [RoboRecast: Intent-Preserving Demonstration Augmentation via Diagnosis-Driven Optimization](https://arxiv.org/abs/2611.32622) |
+| 43 | [morphi-ai/MoRA-World](https://github.com/morphi-ai/MoRA-World) | 15 | [MoRA-World: A World Robots Can Practice In](https://arxiv.org/abs/2612.40964) |
 | 43 | [Robo-Harness/KnowinAgent-for-RoboDojo](https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo) | 15 | [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) |
 | 43 | [roboarchitect-ai/RoboArchitect](https://github.com/roboarchitect-ai/RoboArchitect) | 15 | [RoboArchitect: Automating the Design of Robotic Agents with Persistent Memory](https://arxiv.org/abs/2610.42141) |
-| 45 | [morphi-ai/MoRA-World](https://github.com/morphi-ai/MoRA-World) | 14 | [MoRA-World: A World Robots Can Practice In](https://arxiv.org/abs/2612.40964) |
 | 46 | [BofangJia/LoopEngine](https://github.com/BofangJia/LoopEngine) | 13 | [LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts](https://arxiv.org/abs/2612.06147) |
 | 47 | [nature21/RAPID](https://github.com/nature21/RAPID) | 12 | [RAPID: Robot Agentic Programming from Demonstrations](https://arxiv.org/abs/2609.30249) |
 | 47 | [princeton-prism/veritas](https://github.com/princeton-prism/veritas) | 12 | [Visual Verification Enables Inference-time Steering and Autonomous Policy Improvement](https://arxiv.org/abs/2606.18247) |
@@ -613,7 +613,7 @@ Project repositories may contain code, data, or the authors’ project page. The
 | 63 | [showlab/ForceHarness](https://github.com/showlab/ForceHarness) | 72 | [ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models](https://arxiv.org/abs/2611.21099) |
 | 65 | [EDEM-AI/AgentChord](https://github.com/EDEM-AI/AgentChord) | 71 | [From Reaction to Anticipation: Proactive Failure Recovery through Agentic Task Graph for Robotic Manipulation](https://arxiv.org/abs/2605.11951) |
 | 65 | [real-stanford/gated-memory-policy](https://github.com/real-stanford/gated-memory-policy) | 71 | [Gated Memory Policy: In-Context Memorization and Adaptation](https://arxiv.org/abs/2604.18933) |
-| 67 | [InfRec-Cardinal/REA](https://github.com/InfRec-Cardinal/REA) | 68 | [REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control](https://arxiv.org/abs/2610.42053) |
+| 67 | [InfRec-Cardinal/REA](https://github.com/InfRec-Cardinal/REA) | 69 | [REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control](https://arxiv.org/abs/2610.42053) |
 | 68 | [mikamikasuki/StreamingRUA](https://github.com/mikamikasuki/StreamingRUA) | 65 | [StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](https://arxiv.org/abs/2612.37232) |
 | 69 | [hdacnw/guava-release](https://github.com/hdacnw/guava-release) | 64 | [Guava: Distilling Frontier VLMs into a Compact Agent through a Robotic Manipulation Harness](https://arxiv.org/abs/2606.18363) |
 | 70 | [lose4578/Auriga](https://github.com/lose4578/Auriga) | 55 | [Auriga Technical Report: A Task-Agnostic Agent Harness for Zero-Shot Embodied Manipulation](https://arxiv.org/abs/2611.01112) |
@@ -670,13 +670,13 @@ Project repositories may contain code, data, or the authors’ project page. The
 | 115 | [zju3dv/RoboRecast](https://github.com/zju3dv/RoboRecast) | 16 | [RoboRecast: Intent-Preserving Demonstration Augmentation via Diagnosis-Driven Optimization](https://arxiv.org/abs/2611.32622) |
 | 122 | [AR-WAM/AR-WAM](https://github.com/AR-WAM/AR-WAM) | 15 | [AR-WAM: A Visual-Conditioned Agent-Ready World Action Model for Robotic Manipulation](https://arxiv.org/abs/2609.23578) |
 | 122 | [markli1hoshipu/RoboHarness](https://github.com/markli1hoshipu/RoboHarness) | 15 | [RoboHarness: Memory-Driven Orchestration of Heterogeneous Robot Policies for Long-Horizon Planning](https://arxiv.org/abs/2607.18060) |
+| 122 | [morphi-ai/MoRA-World](https://github.com/morphi-ai/MoRA-World) | 15 | [MoRA-World: A World Robots Can Practice In](https://arxiv.org/abs/2612.40964) |
 | 122 | [physcap/physcap](https://github.com/physcap/physcap) | 15 | [PhysCaP: Grounding Code-as-Policy Agent with Physics-Informed Exploration](https://arxiv.org/abs/2608.21031) |
 | 122 | [Robo-Harness/KnowinAgent-for-RoboDojo](https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo) | 15 | [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) |
 | 122 | [roboarchitect-ai/RoboArchitect](https://github.com/roboarchitect-ai/RoboArchitect) | 15 | [RoboArchitect: Automating the Design of Robotic Agents with Persistent Memory](https://arxiv.org/abs/2610.42141) |
-| 127 | [gxyes/MARS_Chameleon](https://github.com/gxyes/MARS_Chameleon) | 14 | [Chameleon: Control-Indexed Prospective Memory for Visuomotor Manipulation](https://arxiv.org/abs/2603.24576) |
-| 127 | [morphi-ai/MoRA-World](https://github.com/morphi-ai/MoRA-World) | 14 | [MoRA-World: A World Robots Can Practice In](https://arxiv.org/abs/2612.40964) |
-| 127 | [Winniechen2002/Embodied-Playground](https://github.com/Winniechen2002/Embodied-Playground) | 14 | [Embodied Playground: A Long-Horizon Agentic Robotics Benchmark for Physical, Strategic, and Spatial Reasoning](https://arxiv.org/abs/2610.27039) |
-| 127 | [yu2hi13/RoboStream](https://github.com/yu2hi13/RoboStream) | 14 | [RoboStream: Weaving Spatio-Temporal Reasoning with Memory in Vision-Language Models for Robotics](https://arxiv.org/abs/2603.12939) |
+| 128 | [gxyes/MARS_Chameleon](https://github.com/gxyes/MARS_Chameleon) | 14 | [Chameleon: Control-Indexed Prospective Memory for Visuomotor Manipulation](https://arxiv.org/abs/2603.24576) |
+| 128 | [Winniechen2002/Embodied-Playground](https://github.com/Winniechen2002/Embodied-Playground) | 14 | [Embodied Playground: A Long-Horizon Agentic Robotics Benchmark for Physical, Strategic, and Spatial Reasoning](https://arxiv.org/abs/2610.27039) |
+| 128 | [yu2hi13/RoboStream](https://github.com/yu2hi13/RoboStream) | 14 | [RoboStream: Weaving Spatio-Temporal Reasoning with Memory in Vision-Language Models for Robotics](https://arxiv.org/abs/2603.12939) |
 | 131 | [aipixel/MaP-WAM](https://github.com/aipixel/MaP-WAM) | 13 | [Memory as Plans: World-Action Modeling with Memory-Grounded Planning](https://arxiv.org/abs/2609.11561) |
 | 131 | [BofangJia/LoopEngine](https://github.com/BofangJia/LoopEngine) | 13 | [LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts](https://arxiv.org/abs/2612.06147) |
 | 131 | [dannymcy/cyclevla_code](https://github.com/dannymcy/cyclevla_code) | 13 | [CycleVLA: Proactive Self-Correcting Vision-Language-Action Models via Subtask Backtracking and Minimum Bayes Risk Decoding](https://arxiv.org/abs/2601.02295) |
@@ -982,7 +982,7 @@ Project repositories may contain code, data, or the authors’ project page. The
 | 15 | [kaiknower/MobiAgent](https://github.com/kaiknower/MobiAgent) | 20 | [MobiAgent: Dual-Loop Recursive Policy Self-Improvement for Long-Horizon Mobile Manipulation](https://arxiv.org/abs/2610.03476) |
 | 15 | [penn-pal-lab/maestro](https://github.com/penn-pal-lab/maestro) | 20 | [MAESTRO: Orchestrating Robotics Modules with Coding Agents for Zero-Shot Generalist Robots](https://arxiv.org/abs/2511.00917) |
 | 18 | [declare-lab/RoboQuest](https://github.com/declare-lab/RoboQuest) | 15 | [RoboQuest: Generalist Physical Agents that Search, Inspect and Test](https://arxiv.org/abs/2610.10388) |
-| 19 | [morphi-ai/MoRA-World](https://github.com/morphi-ai/MoRA-World) | 14 | [MoRA-World: A World Robots Can Practice In](https://arxiv.org/abs/2612.40964) |
+| 18 | [morphi-ai/MoRA-World](https://github.com/morphi-ai/MoRA-World) | 15 | [MoRA-World: A World Robots Can Practice In](https://arxiv.org/abs/2612.40964) |
 | 20 | [osudrl/Humanoid_Hanoi](https://github.com/osudrl/Humanoid_Hanoi) | 13 | [Humanoid Hanoi: Investigating Shared Whole-Body Control for Skill-Based Box Rearrangement](https://arxiv.org/abs/2602.13850) |
 | 21 | [Robot-Learning-Collective/behavior-1k-solution-2026](https://github.com/Robot-Learning-Collective/behavior-1k-solution-2026) | 12 | [One Policy for 100 Household Tasks: Our Solution for the 2026 BEHAVIOR Challenge](https://arxiv.org/abs/2611.14432) |
 | 22 | [PKU-VaLuE-Lab/Cracking-Mobile-Manipulation](https://github.com/PKU-VaLuE-Lab/Cracking-Mobile-Manipulation) | 10 | [Cracking Mobile Manipulation: From Failure Diagnosis to Agentic Robot System](https://arxiv.org/abs/2610.19600) |
