@@ -3,7 +3,7 @@
 <style>.paper{fill:#f7f9f9}.ink{fill:#152f39}.muted{fill:#51666e}.grid{fill:#dce5e6}.teal{fill:#00786f}.bar{fill:#85c9be}.accent{fill:#ad491e}.line{stroke:#00786f}@media (prefers-color-scheme:dark){.paper{fill:#101a21}.ink{fill:#edf5f6}.muted{fill:#a6bdc5}.grid{fill:#293b45}.teal{fill:#5dd5c1}.bar{fill:#307e78}.accent{fill:#ffac73}.line{stroke:#5dd5c1}}</style>
 <rect x="0.00" y="0.00" width="900.00" height="367.00" class="paper"/>
 <text x="30" y="42" font-size="25" class="ink" text-anchor="start" font-weight="700">Publications by month</text>
-<text x="870" y="41" font-size="17" class="muted" text-anchor="end" font-weight="400">1,336 dated entries in total</text>
+<text x="870" y="41" font-size="17" class="muted" text-anchor="end" font-weight="400">1,375 dated entries in total</text>
 <rect x="31.00" y="66.00" width="13.00" height="13.00" class="bar"/>
 <text x="53" y="78" font-size="16" class="muted" text-anchor="start" font-weight="400">Monthly count</text>
 <polyline points="214.00,72.00 241.00,72.00" fill="none" class="line" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="241" cy="72.00" r="4" class="teal"/>
@@ -52,8 +52,8 @@
 <rect x="745.00" y="134.57" width="36.00" height="157.43" class="bar"/>
 <text x="763" y="319" font-size="15" class="muted" text-anchor="middle" font-weight="400">Nov</text>
 <text x="763" y="344" font-size="18" class="ink" text-anchor="middle" font-weight="700">346</text>
-<rect x="811.00" y="140.03" width="36.00" height="151.97" class="accent"/>
+<rect x="811.00" y="122.28" width="36.00" height="169.72" class="accent"/>
 <text x="829" y="319" font-size="15" class="muted" text-anchor="middle" font-weight="400">Dec</text>
-<text x="829" y="344" font-size="18" class="accent" text-anchor="middle" font-weight="700">334</text>
+<text x="829" y="344" font-size="18" class="accent" text-anchor="middle" font-weight="700">373</text>
 <polyline points="103.00,284.57 169.00,281.23 235.00,275.47 301.00,273.35 367.00,273.50 433.00,271.07 499.00,268.49 565.00,265.61 631.00,256.81 697.00,242.71 763.00,198.57" fill="none" class="line" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="763" cy="198.57" r="5" class="teal"/>
 </svg>
