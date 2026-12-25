@@ -1533,7 +1533,7 @@ The agent builds or improves a separate robot policy or reusable skill through d
 - [arXiv 2026.12.21](https://arxiv.org/abs/2612.34830), PARIS: A Physical Agent-in-the-Loop Recursive Improvement System for High-Precision Robotic Manipulation
   **Task · Manipulation**
 
-- [arXiv 2026.12.21](https://arxiv.org/abs/2612.35514), Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots, [website](https://simon-agentic-humanoid.github.io/), [X · author: debugging physical failures and accumulating executable skills](https://x.com/RunpeiDong/status/2135362720912523702) (247 likes · 20,510 views · Dec 23, 2026)
+- [arXiv 2026.12.21](https://arxiv.org/abs/2612.35514), Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots, [website](https://simon-agentic-humanoid.github.io/), [X · author: debugging physical failures and accumulating executable skills](https://x.com/RunpeiDong/status/2135362720912523702) (603 likes · 47,416 views · Dec 25, 2026)
   **Task · Loco-Manipulation**
 
 - [arXiv 2026.12.21](https://arxiv.org/abs/2612.35284), Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration
@@ -2516,7 +2516,7 @@ These works evaluate capabilities across architectures or study components such 
 - 🌟[arXiv 2026.12.24](https://arxiv.org/abs/2612.40507), SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements, [website](https://haochengwang23.github.io/SkydivetoLab/), [GitHub](https://github.com/SII-ESILab/SkydivetoLab)
   **Task · Manipulation**
 
-- 🌟[arXiv 2026.12.24](https://arxiv.org/abs/2612.40532), WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?, [website](https://worldengine.ai/wedex/), [GitHub](https://github.com/worldEngineDev/WEDex-Harness)
+- 🌟[arXiv 2026.12.24](https://arxiv.org/abs/2612.40532), WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?, [website](https://worldengine.ai/wedex/), [GitHub](https://github.com/worldEngineDev/WEDex-Harness), [X · author: seven frontier models, two dexterous hands and repeated-trial failures](https://x.com/yuewang314/status/2132960184649793930) (2,391 likes · 130,732 views · Dec 25, 2026)
   **Task · Manipulation**
 
 - 🌟[arXiv 2026.12.24](https://arxiv.org/abs/2612.40954), From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf, [website](https://wan-research-group.github.io/EmbodiedPerf/), [GitHub](https://github.com/wan-research-group/EmbodiedPerf)
