@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="618" viewBox="0 0 900 618" font-family="Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="584" viewBox="0 0 900 584" font-family="Arial, sans-serif">
 <title>Recurring title terms</title>
 <style>.paper{fill:#f7f9f9}.ink{fill:#152f39}.muted{fill:#51666e}.grid{fill:#dce5e6}.teal{fill:#00786f}.bar{fill:#85c9be}.accent{fill:#ad491e}.line{stroke:#00786f}@media (prefers-color-scheme:dark){.paper{fill:#101a21}.ink{fill:#edf5f6}.muted{fill:#a6bdc5}.grid{fill:#293b45}.teal{fill:#5dd5c1}.bar{fill:#307e78}.accent{fill:#ffac73}.line{stroke:#5dd5c1}}</style>
-<rect x="0.00" y="0.00" width="900.00" height="618.00" class="paper"/>
+<rect x="0.00" y="0.00" width="900.00" height="584.00" class="paper"/>
 <text x="30" y="42" font-size="25" class="ink" text-anchor="start" font-weight="700">Recurring title terms</text>
 <text x="30" y="72" font-size="16" class="muted" text-anchor="start" font-weight="400">Share of titles mentioning each term in three consecutive periods</text>
 <text x="295" y="111" font-size="16" class="ink" text-anchor="middle" font-weight="700">Mar 2026 – May 2026</text>
@@ -9,7 +9,7 @@
 <text x="515" y="111" font-size="16" class="ink" text-anchor="middle" font-weight="700">Jun 2026 – Aug 2026</text>
 <text x="515" y="134" font-size="15" class="muted" text-anchor="middle" font-weight="400">174 titles</text>
 <text x="735" y="111" font-size="16" class="ink" text-anchor="middle" font-weight="700">Sep 2026 – Nov 2026</text>
-<text x="735" y="134" font-size="15" class="muted" text-anchor="middle" font-weight="400">616 titles</text>
+<text x="735" y="134" font-size="15" class="muted" text-anchor="middle" font-weight="400">633 titles</text>
 <rect x="30.00" y="148.00" width="840.00" height="1.00" class="grid"/>
 <text x="30" y="172" font-size="16" class="ink" text-anchor="start" font-weight="400">manipulation</text>
 <rect x="205.00" y="161.00" width="112.00" height="10.00" class="grid"/>
@@ -19,8 +19,8 @@
 <rect x="425.00" y="161.00" width="90.11" height="10.00" class="teal"/>
 <text x="599" y="172" font-size="16" class="ink" text-anchor="end" font-weight="400">16.1%</text>
 <rect x="645.00" y="161.00" width="112.00" height="10.00" class="grid"/>
-<rect x="645.00" y="161.00" width="94.55" height="10.00" class="teal"/>
-<text x="819" y="172" font-size="16" class="ink" text-anchor="end" font-weight="400">16.9%</text>
+<rect x="645.00" y="161.00" width="92.01" height="10.00" class="teal"/>
+<text x="819" y="172" font-size="16" class="ink" text-anchor="end" font-weight="400">16.4%</text>
 <rect x="30.00" y="182.00" width="840.00" height="1.00" class="grid"/>
 <text x="30" y="206" font-size="16" class="ink" text-anchor="start" font-weight="400">navigation</text>
 <rect x="205.00" y="195.00" width="112.00" height="10.00" class="grid"/>
@@ -30,8 +30,8 @@
 <rect x="425.00" y="195.00" width="67.59" height="10.00" class="teal"/>
 <text x="599" y="206" font-size="16" class="ink" text-anchor="end" font-weight="400">12.1%</text>
 <rect x="645.00" y="195.00" width="112.00" height="10.00" class="grid"/>
-<rect x="645.00" y="195.00" width="50.91" height="10.00" class="teal"/>
-<text x="819" y="206" font-size="16" class="ink" text-anchor="end" font-weight="400">9.1%</text>
+<rect x="645.00" y="195.00" width="51.31" height="10.00" class="teal"/>
+<text x="819" y="206" font-size="16" class="ink" text-anchor="end" font-weight="400">9.2%</text>
 <rect x="30.00" y="216.00" width="840.00" height="1.00" class="grid"/>
 <text x="30" y="240" font-size="16" class="ink" text-anchor="start" font-weight="400">planning</text>
 <rect x="205.00" y="229.00" width="112.00" height="10.00" class="grid"/>
@@ -41,30 +41,30 @@
 <rect x="425.00" y="229.00" width="48.28" height="10.00" class="teal"/>
 <text x="599" y="240" font-size="16" class="ink" text-anchor="end" font-weight="400">8.6%</text>
 <rect x="645.00" y="229.00" width="112.00" height="10.00" class="grid"/>
-<rect x="645.00" y="229.00" width="45.45" height="10.00" class="teal"/>
+<rect x="645.00" y="229.00" width="45.12" height="10.00" class="teal"/>
 <text x="819" y="240" font-size="16" class="ink" text-anchor="end" font-weight="400">8.1%</text>
 <rect x="30.00" y="250.00" width="840.00" height="1.00" class="grid"/>
-<text x="30" y="274" font-size="16" class="ink" text-anchor="start" font-weight="400">memory</text>
+<text x="30" y="274" font-size="16" class="ink" text-anchor="start" font-weight="400">reasoning</text>
 <rect x="205.00" y="263.00" width="112.00" height="10.00" class="grid"/>
-<rect x="205.00" y="263.00" width="59.67" height="10.00" class="teal"/>
-<text x="379" y="274" font-size="16" class="ink" text-anchor="end" font-weight="400">10.7%</text>
+<rect x="205.00" y="263.00" width="27.54" height="10.00" class="teal"/>
+<text x="379" y="274" font-size="16" class="ink" text-anchor="end" font-weight="400">4.9%</text>
 <rect x="425.00" y="263.00" width="112.00" height="10.00" class="grid"/>
-<rect x="425.00" y="263.00" width="54.71" height="10.00" class="teal"/>
-<text x="599" y="274" font-size="16" class="ink" text-anchor="end" font-weight="400">9.8%</text>
+<rect x="425.00" y="263.00" width="41.84" height="10.00" class="teal"/>
+<text x="599" y="274" font-size="16" class="ink" text-anchor="end" font-weight="400">7.5%</text>
 <rect x="645.00" y="263.00" width="112.00" height="10.00" class="grid"/>
-<rect x="645.00" y="263.00" width="37.27" height="10.00" class="teal"/>
-<text x="819" y="274" font-size="16" class="ink" text-anchor="end" font-weight="400">6.7%</text>
+<rect x="645.00" y="263.00" width="44.23" height="10.00" class="teal"/>
+<text x="819" y="274" font-size="16" class="ink" text-anchor="end" font-weight="400">7.9%</text>
 <rect x="30.00" y="284.00" width="840.00" height="1.00" class="grid"/>
-<text x="30" y="308" font-size="16" class="ink" text-anchor="start" font-weight="400">reasoning</text>
+<text x="30" y="308" font-size="16" class="ink" text-anchor="start" font-weight="400">memory</text>
 <rect x="205.00" y="297.00" width="112.00" height="10.00" class="grid"/>
-<rect x="205.00" y="297.00" width="27.54" height="10.00" class="teal"/>
-<text x="379" y="308" font-size="16" class="ink" text-anchor="end" font-weight="400">4.9%</text>
+<rect x="205.00" y="297.00" width="59.67" height="10.00" class="teal"/>
+<text x="379" y="308" font-size="16" class="ink" text-anchor="end" font-weight="400">10.7%</text>
 <rect x="425.00" y="297.00" width="112.00" height="10.00" class="grid"/>
-<rect x="425.00" y="297.00" width="41.84" height="10.00" class="teal"/>
-<text x="599" y="308" font-size="16" class="ink" text-anchor="end" font-weight="400">7.5%</text>
+<rect x="425.00" y="297.00" width="54.71" height="10.00" class="teal"/>
+<text x="599" y="308" font-size="16" class="ink" text-anchor="end" font-weight="400">9.8%</text>
 <rect x="645.00" y="297.00" width="112.00" height="10.00" class="grid"/>
-<rect x="645.00" y="297.00" width="37.27" height="10.00" class="teal"/>
-<text x="819" y="308" font-size="16" class="ink" text-anchor="end" font-weight="400">6.7%</text>
+<rect x="645.00" y="297.00" width="37.16" height="10.00" class="teal"/>
+<text x="819" y="308" font-size="16" class="ink" text-anchor="end" font-weight="400">6.6%</text>
 <rect x="30.00" y="318.00" width="840.00" height="1.00" class="grid"/>
 <text x="30" y="342" font-size="16" class="ink" text-anchor="start" font-weight="400">action</text>
 <rect x="205.00" y="331.00" width="112.00" height="10.00" class="grid"/>
@@ -74,73 +74,62 @@
 <rect x="425.00" y="331.00" width="28.97" height="10.00" class="teal"/>
 <text x="599" y="342" font-size="16" class="ink" text-anchor="end" font-weight="400">5.2%</text>
 <rect x="645.00" y="331.00" width="112.00" height="10.00" class="grid"/>
-<rect x="645.00" y="331.00" width="35.45" height="10.00" class="teal"/>
+<rect x="645.00" y="331.00" width="35.39" height="10.00" class="teal"/>
 <text x="819" y="342" font-size="16" class="ink" text-anchor="end" font-weight="400">6.3%</text>
 <rect x="30.00" y="352.00" width="840.00" height="1.00" class="grid"/>
-<text x="30" y="376" font-size="16" class="ink" text-anchor="start" font-weight="400">harness</text>
+<text x="30" y="376" font-size="16" class="ink" text-anchor="start" font-weight="400">long-horizon</text>
 <rect x="205.00" y="365.00" width="112.00" height="10.00" class="grid"/>
-<rect x="205.00" y="365.00" width="4.59" height="10.00" class="teal"/>
-<text x="379" y="376" font-size="16" class="ink" text-anchor="end" font-weight="400">0.8%</text>
+<rect x="205.00" y="365.00" width="41.31" height="10.00" class="teal"/>
+<text x="379" y="376" font-size="16" class="ink" text-anchor="end" font-weight="400">7.4%</text>
 <rect x="425.00" y="365.00" width="112.00" height="10.00" class="grid"/>
-<rect x="425.00" y="365.00" width="25.75" height="10.00" class="teal"/>
-<text x="599" y="376" font-size="16" class="ink" text-anchor="end" font-weight="400">4.6%</text>
+<rect x="425.00" y="365.00" width="32.18" height="10.00" class="teal"/>
+<text x="599" y="376" font-size="16" class="ink" text-anchor="end" font-weight="400">5.7%</text>
 <rect x="645.00" y="365.00" width="112.00" height="10.00" class="grid"/>
 <rect x="645.00" y="365.00" width="32.73" height="10.00" class="teal"/>
 <text x="819" y="376" font-size="16" class="ink" text-anchor="end" font-weight="400">5.8%</text>
 <rect x="30.00" y="386.00" width="840.00" height="1.00" class="grid"/>
-<text x="30" y="410" font-size="16" class="ink" text-anchor="start" font-weight="400">long-horizon</text>
+<text x="30" y="410" font-size="16" class="ink" text-anchor="start" font-weight="400">control</text>
 <rect x="205.00" y="399.00" width="112.00" height="10.00" class="grid"/>
-<rect x="205.00" y="399.00" width="41.31" height="10.00" class="teal"/>
-<text x="379" y="410" font-size="16" class="ink" text-anchor="end" font-weight="400">7.4%</text>
+<rect x="205.00" y="399.00" width="13.77" height="10.00" class="teal"/>
+<text x="379" y="410" font-size="16" class="ink" text-anchor="end" font-weight="400">2.5%</text>
 <rect x="425.00" y="399.00" width="112.00" height="10.00" class="grid"/>
 <rect x="425.00" y="399.00" width="32.18" height="10.00" class="teal"/>
 <text x="599" y="410" font-size="16" class="ink" text-anchor="end" font-weight="400">5.7%</text>
 <rect x="645.00" y="399.00" width="112.00" height="10.00" class="grid"/>
-<rect x="645.00" y="399.00" width="32.73" height="10.00" class="teal"/>
-<text x="819" y="410" font-size="16" class="ink" text-anchor="end" font-weight="400">5.8%</text>
+<rect x="645.00" y="399.00" width="26.54" height="10.00" class="teal"/>
+<text x="819" y="410" font-size="16" class="ink" text-anchor="end" font-weight="400">4.7%</text>
 <rect x="30.00" y="420.00" width="840.00" height="1.00" class="grid"/>
-<text x="30" y="444" font-size="16" class="ink" text-anchor="start" font-weight="400">control</text>
+<text x="30" y="444" font-size="16" class="ink" text-anchor="start" font-weight="400">policies</text>
 <rect x="205.00" y="433.00" width="112.00" height="10.00" class="grid"/>
 <rect x="205.00" y="433.00" width="13.77" height="10.00" class="teal"/>
 <text x="379" y="444" font-size="16" class="ink" text-anchor="end" font-weight="400">2.5%</text>
 <rect x="425.00" y="433.00" width="112.00" height="10.00" class="grid"/>
-<rect x="425.00" y="433.00" width="32.18" height="10.00" class="teal"/>
-<text x="599" y="444" font-size="16" class="ink" text-anchor="end" font-weight="400">5.7%</text>
+<rect x="425.00" y="433.00" width="38.62" height="10.00" class="teal"/>
+<text x="599" y="444" font-size="16" class="ink" text-anchor="end" font-weight="400">6.9%</text>
 <rect x="645.00" y="433.00" width="112.00" height="10.00" class="grid"/>
-<rect x="645.00" y="433.00" width="26.36" height="10.00" class="teal"/>
-<text x="819" y="444" font-size="16" class="ink" text-anchor="end" font-weight="400">4.7%</text>
+<rect x="645.00" y="433.00" width="21.23" height="10.00" class="teal"/>
+<text x="819" y="444" font-size="16" class="ink" text-anchor="end" font-weight="400">3.8%</text>
 <rect x="30.00" y="454.00" width="840.00" height="1.00" class="grid"/>
-<text x="30" y="478" font-size="16" class="ink" text-anchor="start" font-weight="400">policies</text>
+<text x="30" y="478" font-size="16" class="ink" text-anchor="start" font-weight="400">vision-language</text>
 <rect x="205.00" y="467.00" width="112.00" height="10.00" class="grid"/>
-<rect x="205.00" y="467.00" width="13.77" height="10.00" class="teal"/>
-<text x="379" y="478" font-size="16" class="ink" text-anchor="end" font-weight="400">2.5%</text>
+<rect x="205.00" y="467.00" width="50.49" height="10.00" class="teal"/>
+<text x="379" y="478" font-size="16" class="ink" text-anchor="end" font-weight="400">9.0%</text>
 <rect x="425.00" y="467.00" width="112.00" height="10.00" class="grid"/>
-<rect x="425.00" y="467.00" width="38.62" height="10.00" class="teal"/>
-<text x="599" y="478" font-size="16" class="ink" text-anchor="end" font-weight="400">6.9%</text>
+<rect x="425.00" y="467.00" width="28.97" height="10.00" class="teal"/>
+<text x="599" y="478" font-size="16" class="ink" text-anchor="end" font-weight="400">5.2%</text>
 <rect x="645.00" y="467.00" width="112.00" height="10.00" class="grid"/>
-<rect x="645.00" y="467.00" width="21.82" height="10.00" class="teal"/>
-<text x="819" y="478" font-size="16" class="ink" text-anchor="end" font-weight="400">3.9%</text>
+<rect x="645.00" y="467.00" width="15.92" height="10.00" class="teal"/>
+<text x="819" y="478" font-size="16" class="ink" text-anchor="end" font-weight="400">2.8%</text>
 <rect x="30.00" y="488.00" width="840.00" height="1.00" class="grid"/>
-<text x="30" y="512" font-size="16" class="ink" text-anchor="start" font-weight="400">vision-language</text>
+<text x="30" y="512" font-size="16" class="ink" text-anchor="start" font-weight="400">multi-agent</text>
 <rect x="205.00" y="501.00" width="112.00" height="10.00" class="grid"/>
-<rect x="205.00" y="501.00" width="50.49" height="10.00" class="teal"/>
-<text x="379" y="512" font-size="16" class="ink" text-anchor="end" font-weight="400">9.0%</text>
+<rect x="205.00" y="501.00" width="55.08" height="10.00" class="teal"/>
+<text x="379" y="512" font-size="16" class="ink" text-anchor="end" font-weight="400">9.8%</text>
 <rect x="425.00" y="501.00" width="112.00" height="10.00" class="grid"/>
-<rect x="425.00" y="501.00" width="28.97" height="10.00" class="teal"/>
-<text x="599" y="512" font-size="16" class="ink" text-anchor="end" font-weight="400">5.2%</text>
+<rect x="425.00" y="501.00" width="19.31" height="10.00" class="teal"/>
+<text x="599" y="512" font-size="16" class="ink" text-anchor="end" font-weight="400">3.4%</text>
 <rect x="645.00" y="501.00" width="112.00" height="10.00" class="grid"/>
-<rect x="645.00" y="501.00" width="15.45" height="10.00" class="teal"/>
-<text x="819" y="512" font-size="16" class="ink" text-anchor="end" font-weight="400">2.8%</text>
-<rect x="30.00" y="522.00" width="840.00" height="1.00" class="grid"/>
-<text x="30" y="546" font-size="16" class="ink" text-anchor="start" font-weight="400">multi-agent</text>
-<rect x="205.00" y="535.00" width="112.00" height="10.00" class="grid"/>
-<rect x="205.00" y="535.00" width="55.08" height="10.00" class="teal"/>
-<text x="379" y="546" font-size="16" class="ink" text-anchor="end" font-weight="400">9.8%</text>
-<rect x="425.00" y="535.00" width="112.00" height="10.00" class="grid"/>
-<rect x="425.00" y="535.00" width="19.31" height="10.00" class="teal"/>
-<text x="599" y="546" font-size="16" class="ink" text-anchor="end" font-weight="400">3.4%</text>
-<rect x="645.00" y="535.00" width="112.00" height="10.00" class="grid"/>
-<rect x="645.00" y="535.00" width="8.18" height="10.00" class="teal"/>
-<text x="819" y="546" font-size="16" class="ink" text-anchor="end" font-weight="400">1.5%</text>
-<text x="30" y="596" font-size="15" class="muted" text-anchor="start" font-weight="400">Top seven terms per period, excluding common field words. All bars use a 0–20% scale.</text>
+<rect x="645.00" y="501.00" width="7.96" height="10.00" class="teal"/>
+<text x="819" y="512" font-size="16" class="ink" text-anchor="end" font-weight="400">1.4%</text>
+<text x="30" y="562" font-size="15" class="muted" text-anchor="start" font-weight="400">Top seven terms per period, excluding common field words. All bars use a 0–20% scale.</text>
 </svg>
