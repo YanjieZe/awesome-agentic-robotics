@@ -38,6 +38,21 @@ S1 is the policy or skill that turns a goal into robot motion. Each paper appear
 
 The agent issues robot commands or generates the control program that executes them.
 
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.46803), DuoRUA: Full-Duplex Human-Robot Interaction While Acting
+  **Task · Manipulation + Interaction & Collaboration**
+
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.46256), RoSTA-0.1: Embodying an AI Agent in a Surgical Robot -- Needle Driving in Simulated Suturing Without Task Training, [GitHub](https://github.com/Rosota-Research/RoSTA-0.1)
+  **Task · Manipulation**
+
+- 🌟[arXiv 2026.12.29](https://arxiv.org/abs/2612.46283), Instant-RUA: Less Reasoning through Skill and Program Reuse, [website](https://chenkangjie1123.github.io/Instant-RUA), [GitHub](https://github.com/chenkangjie1123/Instant-RUA)
+  **Task · Manipulation**
+
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.47093), MixWorld: Sim-and-Real Co-Training for Robotic World Models
+  **Task · Manipulation**
+
+- [arXiv 2026.12.28](https://arxiv.org/abs/2612.45572), Agentic Interactive Real-to-Sim for Robotic Manipulation
+  **Task · Manipulation**
+
 - 🌟[arXiv 2026.12.28](https://arxiv.org/abs/2612.44558), ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation, [GitHub](https://github.com/yaowu-ai/actbridge-robodojo-submission)
   **Task · Manipulation**
 
@@ -616,6 +631,21 @@ The agent issues robot commands or generates the control program that executes t
 
 The agent selects, sequences or supervises existing skills or policies. The executor translates each subgoal into motion.
 
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.45982), One Action Protocol for All Robots
+  **Task · Manipulation + Loco-Manipulation**
+
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.46665), DriveSys²: How General-Purpose Agents Share Control with Driving Models
+  **Task · Locomotion & Navigation**
+
+- 🌟[arXiv 2026.12.29](https://arxiv.org/abs/2612.46275), Deixis: Following Counterfactual Robot Instructions through Two Points, [website](https://jinzijie-bupt.github.io/Deixis), [GitHub](https://github.com/jinzijie-bupt/Deixis)
+  **Task · Manipulation**
+
+- 🌟[arXiv 2026.12.29](https://arxiv.org/abs/2612.46933), Neural Network Programming Across Architectures and Modalities, [GitHub](https://github.com/3800656636/neural-network-programming)
+  **Task · Manipulation**
+
+- [arXiv 2026.12.28](https://arxiv.org/abs/2612.45040), AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control
+  **Task · Manipulation**
+
 - 🌟[arXiv 2026.12.28](https://arxiv.org/abs/2612.44211), Versal: Generalizable, Language-Steerable Control Across Every Robot, [website](https://latentversetech.com/blog/versal.html), [GitHub](https://github.com/LatentVerseTech/Versal), [X · author: language-steered execution beneath an asynchronous planning agent](https://x.com/Gu__Zhang/status/2136192956147421515) (293 likes · 191,730 views · Dec 28, 2026)
   **Task · Manipulation**
 
@@ -781,7 +811,7 @@ The agent selects, sequences or supervises existing skills or policies. The exec
 - [arXiv 2026.12.14](https://arxiv.org/abs/2612.22199), Emerge-ICL: A Unified Interaction Context for Robot Use Agent System
   **Task · Manipulation**
 
-- [arXiv 2026.12.14](https://arxiv.org/abs/2612.22832), Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities, [website](https://matcha-humanoid.github.io/), [X · author: composing trackers by task objectives](https://x.com/Xialin_He/status/2132924038192546265) (74 likes · 3,718 views · Dec 16, 2026)
+- [arXiv 2026.12.14](https://arxiv.org/abs/2612.22832), Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities, [website](https://matcha-humanoid.github.io/)
   **Task · Loco-Manipulation**
 
 - [arXiv 2026.12.14](https://arxiv.org/abs/2612.22959), AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots
@@ -1656,6 +1686,27 @@ The agent selects, sequences or supervises existing skills or policies. The exec
 
 The agent builds or improves a separate robot policy or reusable skill through data collection, feedback, program revision or training.
 
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.45878), SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents
+  **Task · Locomotion & Navigation**
+
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.46069), V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming
+  **Task · Manipulation**
+
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.46234), Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement
+  **Task · Manipulation**
+
+- 🌟[arXiv 2026.12.29](https://arxiv.org/abs/2612.46251), Code-Guided Policy Learning, [website](https://yutong021.github.io/CGPL), [GitHub](https://github.com/yutong021/CGPL)
+  **Task · Manipulation**
+
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.46774), Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations
+  **Task · Manipulation**
+
+- [arXiv 2026.12.28](https://arxiv.org/abs/2612.46009), Failure-Driven Flywheel
+  **Task · Manipulation**
+
+- [arXiv 2026.12.28](https://arxiv.org/abs/2612.45610), Can Large Language Models Directly Construct Neural Robot Policies?
+  **Task · Manipulation**
+
 - [arXiv 2026.12.28](https://arxiv.org/abs/2612.44077), SimFoundry: Closed-Loop Simulation Generation with Embodied Program Validation
   **Task · Manipulation**
 
@@ -1998,7 +2049,7 @@ The agent builds or improves a separate robot policy or reusable skill through d
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.05579), Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning
   **Task · Manipulation**
 
-- 🌟[arXiv 2026.12.03](https://arxiv.org/abs/2612.06252), Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates, [GitHub](https://github.com/XinyueZhuXY/agentic-data-curation)
+- 🌟[arXiv 2026.12.03](https://arxiv.org/abs/2612.06252), Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates, [GitHub](https://github.com/XinyueZhuXY/agentic-data-curation), [companion repository](https://github.com/YolandaXZhu/ARISE-harness), [X · author: ARISE rewrites executable policies from failure feedback across 54 tasks](https://x.com/YolandaXZhu/status/2138079670637940921) (281 likes · 14,617 views · Dec 30, 2026)
   **Task · Manipulation**
 
 - 🌟[arXiv 2026.12.03](https://arxiv.org/abs/2612.06147), LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts, [website](https://bofangjia.github.io/LoopEngine/), [GitHub](https://github.com/BofangJia/LoopEngine)
@@ -2419,6 +2470,33 @@ The agent builds or improves a separate robot policy or reusable skill through d
 
 The model that reasons about the task is trained to produce robot actions or executable action programs.
 
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.45950), From In-Distribution to Out-of-Distribution: Rethinking Inference and RoPE in World-Action Models, AAAI 2027
+  **Task · Manipulation**
+
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.46308), Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation, [website](https://robota-ai.github.io/robota-pd), [GitHub](https://github.com/robota-ai/robota)
+  **Task · Manipulation**
+
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.46477), When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models
+  **Task · Manipulation**
+
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.46574), RegICL: In-Context Robot Learning with Region-Level Retrieval
+  **Task · Manipulation**
+
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.46840), InstantWAM: Instant World Action Model via Asymmetric One-Step Decoding, ICLR 2027
+  **Task · Manipulation**
+
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.46910), RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents
+  **Task · Manipulation**
+
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.46953), ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling
+  **Task · Manipulation**
+
+- 🌟[arXiv 2026.12.29](https://arxiv.org/abs/2612.47164), WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations, [website](https://worv-ai.github.io/worv-0), [GitHub](https://github.com/worv-ai/WoRV-0)
+  **Task · Manipulation**
+
+- [arXiv 2026.12.28](https://arxiv.org/abs/2612.44398), Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence, [website](https://www.genmo.ai/blog/mochi2)
+  **Task · Manipulation + Loco-Manipulation**
+
 - [arXiv 2026.12.28](https://arxiv.org/abs/2612.44292), AeroEVA: Unified World Modeling and VLM Policy Learning for Embodied Aerial Search, ICLR 2027, [website](https://humblegamer.github.io/aeroeva)
   **Task · Locomotion & Navigation**
 
@@ -2442,6 +2520,12 @@ The model that reasons about the task is trained to produce robot actions or exe
 
 - [arXiv 2026.12.27](https://arxiv.org/abs/2612.44021), IntentRecall: Grounding Instructions in Pixels and Paths through Revisable Memory
   **Task · Locomotion & Navigation**
+
+- [arXiv 2026.12.26](https://arxiv.org/abs/2612.42894), AerialWAM: Reconstructive Aerial World Action Model for Open-world Semantic-level Object-goal Search
+  **Task · Locomotion & Navigation**
+
+- [arXiv 2026.12.26](https://arxiv.org/abs/2612.42918), AnchorWAM: Imagining Key Events for Faster and Reliable Robotic Manipulation
+  **Task · Manipulation**
 
 - 🌟[arXiv 2026.12.26](https://arxiv.org/abs/2612.43021), MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents, [website](https://humyushi.github.io/MidRobo), [GitHub](https://github.com/HumyuShi/MidRobo)
   **Task · Manipulation + Loco-Manipulation**
@@ -2584,7 +2668,7 @@ The model that reasons about the task is trained to produce robot actions or exe
 - 🌟[arXiv 2026.12.14](https://arxiv.org/abs/2612.21380), DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models, [website](https://drivedistill.github.io/), [GitHub](https://github.com/jehrenstonemann/DriveDistill)
   **Task · Locomotion & Navigation**
 
-- 🌟[arXiv 2026.12.11](https://arxiv.org/abs/2612.18627), Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces, [website](https://lento-1.github.io/), [GitHub](https://github.com/RLinf/RPent), [X · author: minimal-complete robot interface and sim-only training](https://x.com/gaofeng220/status/2132666232797303258) (2 likes · 115 views · Dec 15, 2026)
+- 🌟[arXiv 2026.12.11](https://arxiv.org/abs/2612.18627), Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces, [website](https://lento-1.github.io/), [GitHub](https://github.com/RLinf/RPent)
   **Task · Manipulation**
 
 - 🌟[arXiv 2026.12.11](https://arxiv.org/abs/2612.18219), ST2Nav: Learning Spatio-Temporal Relations for Topological Vision-and-Language Navigation, [GitHub](https://github.com/shannanshouyin/ST2Nav)
@@ -2850,6 +2934,30 @@ The model that reasons about the task is trained to produce robot actions or exe
 
 These works evaluate capabilities across architectures or study components such as perception, simulators, robot design and safety.
 
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.45801), When Must a Robot Plan Change? Safety Judgements and Action Changes in Language Models
+  **Evaluation**
+
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.45889), RobotEQ 4.0: Towards Counterfactual Social Proactive Intelligence in Embodied Agents
+  **Evaluation**
+
+- 🌟[arXiv 2026.12.29](https://arxiv.org/abs/2612.45978), Auditing world models with limited controller access, [GitHub](https://github.com/ay-bh/world-model-audit)
+  **Evaluation**
+
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.46049), HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes
+  **Evaluation**
+
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.46056), Can Embodied Agents Proactively Take Socially Appropriate Actions?, [website](https://yutoshibata07.github.io/EmbSocialBench)
+  **Evaluation**
+
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.46224), BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications
+  **Evaluation**
+
+- 🌟[arXiv 2026.12.29](https://arxiv.org/abs/2612.47170), Selection Regret: Validating Automatic Evaluators for Robot Policies, [GitHub](https://github.com/dongdongbh/selection-regret)
+  **Evaluation**
+
+- 🌟[arXiv 2026.12.28](https://arxiv.org/abs/2612.45578), MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps, [website](https://muxin-zhou.github.io/MapNavBench), [GitHub](https://github.com/muxin-zhou/MapNavBench)
+  **Evaluation**
+
 - [arXiv 2026.12.28](https://arxiv.org/abs/2612.44088), BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence, [website](http://behavior-humanoid.stanford.edu)
   **Task · Loco-Manipulation**
 
@@ -2910,7 +3018,7 @@ These works evaluate capabilities across architectures or study components such 
 - 🌟[arXiv 2026.12.24](https://arxiv.org/abs/2612.40507), SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements, [website](https://haochengwang23.github.io/SkydivetoLab/), [GitHub](https://github.com/SII-ESILab/SkydivetoLab)
   **Task · Manipulation**
 
-- 🌟[arXiv 2026.12.24](https://arxiv.org/abs/2612.40532), WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?, [website](https://worldengine.ai/wedex/), [GitHub](https://github.com/worldEngineDev/WEDex-Harness), [X · author: seven frontier models, two dexterous hands and repeated-trial failures](https://x.com/yuewang314/status/2132960184649793930) (2,388 likes · 133,817 views · Dec 29, 2026)
+- 🌟[arXiv 2026.12.24](https://arxiv.org/abs/2612.40532), WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?, [website](https://worldengine.ai/wedex/), [GitHub](https://github.com/worldEngineDev/WEDex-Harness)
   **Task · Manipulation**
 
 - 🌟[arXiv 2026.12.24](https://arxiv.org/abs/2612.40954), From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf, [website](https://wan-research-group.github.io/EmbodiedPerf/), [GitHub](https://github.com/wan-research-group/EmbodiedPerf)
