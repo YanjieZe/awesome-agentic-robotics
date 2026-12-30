@@ -15,7 +15,7 @@ Project repositories may contain code, data, or the authors’ project page. The
 | 1 | [Agent Learns to Be Robot](#agent-learns-to-be-robot) | 19,005 | 90 | 12.5 | 90/183 |
 | 2 | [Agent Controls Policies](#agent-controls-policies) | 12,035 | 188 | 3 | 188/470 |
 | 3 | [Agent Uses Robot](#agent-uses-robot) | 8,723 | 106 | 8 | 106/234 |
-| 4 | [Agent Trains Robot](#agent-trains-robot) | 8,082 | 151 | 3 | 151/322 |
+| 4 | [Agent Trains Robot](#agent-trains-robot) | 8,083 | 151 | 3 | 151/322 |
 
 ## Four tasks by total stars
 
@@ -386,9 +386,9 @@ Project repositories may contain code, data, or the authors’ project page. The
 | 42 | [zju3dv/RoboRecast](https://github.com/zju3dv/RoboRecast) | 17 | [RoboRecast: Intent-Preserving Demonstration Augmentation via Diagnosis-Driven Optimization](https://arxiv.org/abs/2611.32622) |
 | 43 | [Haaareally/AdaHVLA-Adaptive_Harness_VLA](https://github.com/Haaareally/AdaHVLA-Adaptive_Harness_VLA) | 16 | [AdaHVLA: Adaptive Harnesses for Long-Horizon Vision-Language-Action Execution](https://arxiv.org/abs/2609.29204) |
 | 43 | [Hoar012/FAR](https://github.com/Hoar012/FAR) | 16 | [FAR: Failure-Aware Retry for Test-Time Recovery and Continual Policy Improvement](https://arxiv.org/abs/2607.01111) |
+| 45 | [neo866626-blip/META-Robot](https://github.com/neo866626-blip/META-Robot) | 15 | [META-Robot: Self-Cognition and Capability Scaling in Agentic Robots](https://arxiv.org/abs/2610.41868) |
 | 45 | [Robo-Harness/KnowinAgent-for-RoboDojo](https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo) | 15 | [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) |
 | 45 | [roboarchitect-ai/RoboArchitect](https://github.com/roboarchitect-ai/RoboArchitect) | 15 | [RoboArchitect: Automating the Design of Robotic Agents with Persistent Memory](https://arxiv.org/abs/2610.42141) |
-| 47 | [neo866626-blip/META-Robot](https://github.com/neo866626-blip/META-Robot) | 14 | [META-Robot: Self-Cognition and Capability Scaling in Agentic Robots](https://arxiv.org/abs/2610.41868) |
 | 48 | [BofangJia/LoopEngine](https://github.com/BofangJia/LoopEngine) | 13 | [LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts](https://arxiv.org/abs/2612.06147) |
 | 48 | [nature21/RAPID](https://github.com/nature21/RAPID) | 13 | [RAPID: Robot Agentic Programming from Demonstrations](https://arxiv.org/abs/2609.30249) |
 | 48 | [princeton-prism/veritas](https://github.com/princeton-prism/veritas) | 13 | [Visual Verification Enables Inference-time Steering and Autonomous Policy Improvement](https://arxiv.org/abs/2606.18247) |
